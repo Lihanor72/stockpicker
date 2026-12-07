@@ -1,552 +1,80 @@
 {
- "generated": "2026-12-05 02:59 UTC",
+ "generated": "2026-12-07 20:58 UTC",
  "note": "Shortlist from the free auto-scan. Prices from Yahoo (delayed, end of day for the last bar). Verify before use.",
  "takeovers": {
   "added": [],
-  "removed": [],
+  "removed": [
+   "Spire Healthcare Group plc"
+  ],
   "new_offeror": []
  },
  "movers": [
   {
-   "t": "DUKE",
+   "t": "ORCP",
    "m": "UK small",
-   "n": "Duke Royalty Limited",
-   "pxs": "15.25p",
-   "d1": -27.4,
+   "n": "ORACLE POWER PLC",
+   "pxs": "0.04p",
+   "d1": 25.0,
+   "d5": 8.1,
+   "fromHi": -60.0,
+   "rv": 1.7,
+   "rsi": 56.0,
+   "sig": null
+  },
+  {
+   "t": "SWC",
+   "m": "UK small",
+   "n": "The Smarter Web Company Plc",
+   "pxs": "22.12p",
+   "d1": -23.0,
+   "d5": -33.0,
+   "fromHi": -73.9,
+   "rv": 4.4,
+   "rsi": 25.0,
+   "sig": null
+  },
+  {
+   "t": "SALT",
+   "m": "UK small",
+   "n": "Microsalt",
+   "pxs": "11.5p",
+   "d1": -17.9,
    "d5": -14.8,
-   "fromHi": -48.3,
-   "rv": 8.3,
+   "fromHi": -82.0,
+   "rv": 2.1,
+   "rsi": 24.0,
+   "sig": "Oversold",
+   "news": [
+    {
+     "h": "Trading Update and Commercial Outlook",
+     "pos": [],
+     "neg": [
+      "delay"
+     ],
+     "u": "https://www.investegate.co.uk/announcement/rns/microsalt--salt/trading-update-and-commercial-outlook/9910891"
+    }
+   ]
+  },
+  {
+   "t": "MPAL",
+   "m": "UK small",
+   "n": "Medpal Ai Plc",
+   "pxs": "2.54p",
+   "d1": -16.7,
+   "d5": -20.6,
+   "fromHi": -68.6,
+   "rv": 3.1,
    "rsi": 31.0,
    "sig": "Oversold",
    "news": [
     {
-     "h": "Interim Dividend and Dividend Declaration",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/duke-royalty-limited--duke/interim-dividend-and-dividend-declaration/9906364"
-    },
-    {
-     "h": "Interim Financial Results",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/duke-royalty-limited--duke/interim-financial-results-/9906235"
-    }
-   ]
-  },
-  {
-   "t": "TTG",
-   "m": "UK small",
-   "n": "Tt Electronics",
-   "pxs": "228p",
-   "d1": 24.6,
-   "d5": 30.3,
-   "fromHi": 14.5,
-   "rv": 3.5,
-   "rsi": 78.0,
-   "sig": "Breaking out",
-   "news": [
-    {
-     "h": "Trading Update",
-     "pos": [
-      "ahead of market expectations"
-     ],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/tt-electronics--ttg/trading-update/9906167"
-    }
-   ]
-  },
-  {
-   "t": "MPL",
-   "m": "UK small",
-   "n": "Mercantile Ports Logistics Limited",
-   "pxs": "3.05p",
-   "d1": 24.5,
-   "d5": 22.0,
-   "fromHi": -38.3,
-   "rv": 1.6,
-   "rsi": 52.0,
-   "sig": null,
-   "news": [
-    {
-     "h": "Outcome of Section 12A application",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/mercantile-ports-logistics-limited--mpl/outcome-of-section-12a-application/9910334"
-    }
-   ]
-  },
-  {
-   "t": "GNIP",
-   "m": "UK small",
-   "n": "Genip",
-   "pxs": "2.05p",
-   "d1": -18.8,
-   "d5": -19.6,
-   "fromHi": -86.3,
-   "rv": 2.4,
-   "rsi": 45.0,
-   "sig": null,
-   "news": [
-    {
-     "h": "Conditional Placing",
+     "h": "November Trading Update",
      "pos": [],
      "neg": [
       "placing",
       "subscription"
      ],
-     "u": "https://www.investegate.co.uk/announcement/rns/genip--gnip/conditional-placing/9903529"
-    }
-   ]
-  },
-  {
-   "t": "GSCU",
-   "m": "UK small",
-   "n": "Great Southern Copper",
-   "pxs": "1.38p",
-   "d1": -16.7,
-   "d5": -14.1,
-   "fromHi": -67.3,
-   "rv": 11.1,
-   "rsi": 34.0,
-   "sig": null,
-   "news": [
-    {
-     "h": "Result of Accelerated Bookbuild and Subscription",
-     "pos": [],
-     "neg": [
-      "subscription"
-     ],
-     "u": "https://www.investegate.co.uk/announcement/rns/great-southern-copper--gscu/result-of-accelerated-bookbuild-and-subscription-/9907147"
-    },
-    {
-     "h": "Launch of Accelerated Bookbuild and Subscription",
-     "pos": [],
-     "neg": [
-      "subscription"
-     ],
-     "u": "https://www.investegate.co.uk/announcement/rns/great-southern-copper--gscu/launch-of-accelerated-bookbuild-and-subscription/9906178"
-    }
-   ]
-  },
-  {
-   "t": "WSBN",
-   "m": "UK small",
-   "n": "Wishbone Gold Di",
-   "pxs": "18p",
-   "d1": -14.3,
-   "d5": 136.1,
-   "fromHi": -85.6,
-   "rv": 24.8,
-   "rsi": 66.0,
-   "sig": null,
-   "news": [
-    {
-     "h": "Capital Access Window - Wishbone Gold Plc",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/wishbone-gold-di---wsbn/capital-access-window-wishbone-gold-plc/9907010"
-    },
-    {
-     "h": "Result of Fundraise, Resumption of Trading and TVR",
-     "pos": [],
-     "neg": [
-      "fundrais"
-     ],
-     "u": "https://www.investegate.co.uk/announcement/rns/wishbone-gold-di---wsbn/result-of-fundraise-resumption-of-trading-and-tvr/9906216"
-    }
-   ]
-  },
-  {
-   "t": "FAB",
-   "m": "UK small",
-   "n": "Fusion Antibodies",
-   "pxs": "4.5p",
-   "d1": 12.5,
-   "d5": 12.5,
-   "fromHi": -77.5,
-   "rv": 2.8,
-   "rsi": 41.0,
-   "sig": null,
-   "news": [
-    {
-     "h": "Half-year Financial Report",
-     "pos": [],
-     "neg": [
-      "going concern"
-     ],
-     "u": "https://www.investegate.co.uk/announcement/rns/fusion-antibodies--fab/half-year-financial-report/9906152"
-    }
-   ]
-  },
-  {
-   "t": "HVO",
-   "m": "UK small",
-   "n": "Hvivo",
-   "pxs": "5.1p",
-   "d1": 10.9,
-   "d5": 10.9,
-   "fromHi": -53.6,
-   "rv": 3.2,
-   "rsi": 52.0,
-   "sig": null,
-   "news": [
-    {
-     "h": "£8.9m influenza human challenge trial contract",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/hvivo--hvo/-8-9m-influenza-human-challenge-trial-contract/9906159"
-    }
-   ]
-  },
-  {
-   "t": "MONY",
-   "m": "FTSE",
-   "n": "MONY Group",
-   "pxs": "227p",
-   "d1": 10.7,
-   "d5": 10.2,
-   "fromHi": 2.8,
-   "rv": 3.5,
-   "rsi": 71.0,
-   "sig": "Breaking out",
-   "news": [
-    {
-     "h": "Trading Statement",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/moneysupermarket-com-group--mony/trading-statement/9906142"
-    }
-   ]
-  },
-  {
-   "t": "RGG",
-   "m": "UK small",
-   "n": "Rentguarantor Holdings Plc",
-   "pxs": "57.5p",
-   "d1": 10.6,
-   "d5": -36.5,
-   "fromHi": -50.0,
-   "rv": 2.7,
-   "rsi": 21.0,
-   "sig": "Oversold",
-   "news": [
-    {
-     "h": "Directors’ Dealings",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/rentguarantor-holdings-plc--rgg/directors-dealings/9908539"
-    }
-   ]
-  },
-  {
-   "t": "IGP",
-   "m": "UK small",
-   "n": "Intercede Group",
-   "pxs": "190p",
-   "d1": 10.5,
-   "d5": 31.0,
-   "fromHi": 6.7,
-   "rv": 5.3,
-   "rsi": 78.0,
-   "sig": "Breaking out"
-  },
-  {
-   "t": "ARM",
-   "m": "US Large",
-   "n": "Arm Holdings",
-   "pxs": "$161.39",
-   "d1": -10.2,
-   "d5": -5.9,
-   "fromHi": -64.3,
-   "rv": 1.5,
-   "rsi": 40.0,
-   "sig": null
-  },
-  {
-   "t": "VTY",
-   "m": "FTSE",
-   "n": "Vistry Group",
-   "pxs": "58.75p",
-   "d1": 9.8,
-   "d5": -70.6,
-   "fromHi": -92.1,
-   "rv": 3.4,
-   "rsi": 17.0,
-   "sig": "Oversold"
-  },
-  {
-   "t": "VSXY",
-   "m": "US",
-   "n": "Victoria's Secret",
-   "pxs": "$75.92",
-   "d1": 9.6,
-   "d5": -19.4,
-   "fromHi": -34.7,
-   "rv": 2.4,
-   "rsi": 36.0,
-   "sig": null
-  },
-  {
-   "t": "BV",
-   "m": "US",
-   "n": "BrightView",
-   "pxs": "$10.26",
-   "d1": 9.5,
-   "d5": 14.1,
-   "fromHi": -31.6,
-   "rv": 3.3,
-   "rsi": 57.0,
-   "sig": null
-  },
-  {
-   "t": "ORCL",
-   "m": "US Large",
-   "n": "Oracle Corporation",
-   "pxs": "$97.52",
-   "d1": -9.4,
-   "d5": -9.0,
-   "fromHi": -61.0,
-   "rv": 1.6,
-   "rsi": 35.0,
-   "sig": null
-  },
-  {
-   "t": "FUTR",
-   "m": "UK small",
-   "n": "Future",
-   "pxs": "253p",
-   "d1": -9.4,
-   "d5": -5.4,
-   "fromHi": -60.4,
-   "rv": 4.9,
-   "rsi": 38.0,
-   "sig": null,
-   "news": [
-    {
-     "h": "Director/PDMR Shareholding",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/future--futr/director-pdmr-shareholding/9908581"
-    },
-    {
-     "h": "Sale of Future B2B",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/future--futr/sale-of-future-b2b/9906357"
-    }
-   ]
-  },
-  {
-   "t": "MSTR",
-   "m": "US Large",
-   "n": "MicroStrategy",
-   "pxs": "$64.40",
-   "d1": -9.2,
-   "d5": -21.1,
-   "fromHi": -67.5,
-   "rv": 2.9,
-   "rsi": 25.0,
-   "sig": null
-  },
-  {
-   "t": "QHE",
-   "m": "UK small",
-   "n": "Quantum Helium Limited",
-   "pxs": "0.9p",
-   "d1": 9.1,
-   "d5": -3.2,
-   "fromHi": -82.7,
-   "rv": 2.0,
-   "rsi": 33.0,
-   "sig": null,
-   "news": [
-    {
-     "h": "Director/PDMR Shareholding",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/quantum-helium-limited--qhe/director-pdmr-shareholding/9907602"
-    }
-   ]
-  },
-  {
-   "t": "SWG",
-   "m": "AIM",
-   "n": "Shearwater Group",
-   "pxs": "76p",
-   "d1": 8.6,
-   "d5": 14.3,
-   "fromHi": 1.3,
-   "rv": 8.7,
-   "rsi": 78.0,
-   "sig": "Breaking out",
-   "news": [
-    {
-     "h": "Capital Reduction approved by High Court",
-     "pos": [
-      "buyback"
-     ],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/shearwater-group--swg/capital-reduction-approved-by-high-court/9903784"
-    }
-   ]
-  },
-  {
-   "t": "FTNT",
-   "m": "US Large",
-   "n": "Fortinet",
-   "pxs": "$178.25",
-   "d1": 8.3,
-   "d5": 27.8,
-   "fromHi": -9.6,
-   "rv": 1.9,
-   "rsi": 73.0,
-   "sig": null
-  },
-  {
-   "t": "WXBT",
-   "m": "UK small",
-   "n": "WISDOMTREE PHYSICAL BITCOIN",
-   "pxs": "1,001p",
-   "d1": -8.3,
-   "d5": -8.9,
-   "fromHi": -42.3,
-   "rv": 8.3,
-   "rsi": 28.0,
-   "sig": null
-  },
-  {
-   "t": "ECOB",
-   "m": "UK small",
-   "n": "Eco Buildings Group Plc",
-   "pxs": "8.5p",
-   "d1": -8.1,
-   "d5": -12.8,
-   "fromHi": -54.1,
-   "rv": 4.6,
-   "rsi": 20.0,
-   "sig": "Oversold",
-   "news": [
-    {
-     "h": "New Manufacturing Line Installation Underway",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/eco-buildings-group-plc--ecob/new-manufacturing-line-installation-underway/9908566"
-    }
-   ]
-  },
-  {
-   "t": "KR1",
-   "m": "UK small",
-   "n": "Kr1 Plc",
-   "pxs": "19p",
-   "d1": -7.3,
-   "d5": 5.6,
-   "fromHi": -34.5,
-   "rv": 3.0,
-   "rsi": 50.0,
-   "sig": null
-  },
-  {
-   "t": "LDG",
-   "m": "AIM",
-   "n": "Logistics Development Group",
-   "pxs": "22.25p",
-   "d1": -7.3,
-   "d5": -8.2,
-   "fromHi": -11.0,
-   "rv": 4.3,
-   "rsi": 41.0,
-   "sig": null,
-   "news": [
-    {
-     "h": "Disclosure Table",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/logistics-development-group--ldg/disclosure-table/9908005"
-    },
-    {
-     "h": "No intention to make an offer for LDG",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/logistics-development-group--ldg/no-intention-to-make-an-offer-for-ldg/9907990"
-    }
-   ]
-  }
- ],
- "breakouts": [
-  {
-   "t": "SWG",
-   "m": "AIM",
-   "n": "Shearwater Group",
-   "pxs": "76p",
-   "d1": 8.6,
-   "d5": 14.3,
-   "fromHi": 1.3,
-   "rv": 8.7,
-   "rsi": 78.0,
-   "sig": "Breaking out",
-   "news": [
-    {
-     "h": "Capital Reduction approved by High Court",
-     "pos": [
-      "buyback"
-     ],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/shearwater-group--swg/capital-reduction-approved-by-high-court/9903784"
-    }
-   ]
-  },
-  {
-   "t": "IGP",
-   "m": "UK small",
-   "n": "Intercede Group",
-   "pxs": "190p",
-   "d1": 10.5,
-   "d5": 31.0,
-   "fromHi": 6.7,
-   "rv": 5.3,
-   "rsi": 78.0,
-   "sig": "Breaking out"
-  },
-  {
-   "t": "TTG",
-   "m": "UK small",
-   "n": "Tt Electronics",
-   "pxs": "228p",
-   "d1": 24.6,
-   "d5": 30.3,
-   "fromHi": 14.5,
-   "rv": 3.5,
-   "rsi": 78.0,
-   "sig": "Breaking out",
-   "news": [
-    {
-     "h": "Trading Update",
-     "pos": [
-      "ahead of market expectations"
-     ],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/tt-electronics--ttg/trading-update/9906167"
-    }
-   ]
-  },
-  {
-   "t": "MONY",
-   "m": "FTSE",
-   "n": "MONY Group",
-   "pxs": "227p",
-   "d1": 10.7,
-   "d5": 10.2,
-   "fromHi": 2.8,
-   "rv": 3.5,
-   "rsi": 71.0,
-   "sig": "Breaking out",
-   "news": [
-    {
-     "h": "Trading Statement",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/moneysupermarket-com-group--mony/trading-statement/9906142"
+     "u": "https://www.investegate.co.uk/announcement/rns/medpal-ai-plc--mpal/november-trading-update-/9910912"
     }
    ]
   },
@@ -554,120 +82,406 @@
    "t": "ETON",
    "m": "US",
    "n": "Eton Pharmaceuticals",
-   "pxs": "$72.16",
-   "d1": 6.9,
-   "d5": 7.9,
-   "fromHi": 2.2,
-   "rv": 2.4,
-   "rsi": 68.0,
-   "sig": "Breaking out"
+   "pxs": "$61.54",
+   "d1": -14.7,
+   "d5": -5.5,
+   "fromHi": -15.3,
+   "rv": 3.4,
+   "rsi": 49.0,
+   "sig": null
   },
   {
-   "t": "OGN",
-   "m": "US",
-   "n": "Organon & Co.",
-   "pxs": "$13.94",
-   "d1": 0.1,
-   "d5": 0.6,
-   "fromHi": 0.0,
-   "rv": 2.2,
-   "rsi": 63.0,
-   "sig": "Breaking out"
-  },
-  {
-   "t": "SFR",
+   "t": "MPL",
    "m": "UK small",
-   "n": "Severfield",
-   "pxs": "45.1p",
-   "d1": 4.9,
-   "d5": 12.9,
-   "fromHi": 0.2,
-   "rv": 1.5,
-   "rsi": 70.0,
+   "n": "Mercantile Ports Logistics Limited",
+   "pxs": "0.675p",
+   "d1": -12.9,
+   "d5": -73.5,
+   "fromHi": -86.3,
+   "rv": 2.0,
+   "rsi": 29.0,
+   "sig": "Oversold"
+  },
+  {
+   "t": "EEE",
+   "m": "UK small",
+   "n": "Empire Metals Limited Npv Di",
+   "pxs": "32p",
+   "d1": 12.7,
+   "d5": 12.7,
+   "fromHi": -39.6,
+   "rv": 2.6,
+   "rsi": 69.0,
+   "sig": null,
+   "news": [
+    {
+     "h": "Capital Access Window - Empire Metals Limited",
+     "pos": [],
+     "neg": [
+      "fundrais"
+     ],
+     "u": "https://www.investegate.co.uk/announcement/rns/empire-metals-limited-npv-di---eee/capital-access-window-empire-metals-limited/9911704"
+    },
+    {
+     "h": "ASX Offer Update & Restoration of Trading on AIM",
+     "pos": [],
+     "neg": [],
+     "u": "https://www.investegate.co.uk/announcement/rns/empire-metals-limited-npv-di---eee/asx-offer-update-restoration-of-trading-on-aim/9910915"
+    }
+   ]
+  },
+  {
+   "t": "LEU",
+   "m": "US",
+   "n": "Centrus Energy Corp.",
+   "pxs": "$74.47",
+   "d1": -10.8,
+   "d5": -15.7,
+   "fromHi": -78.5,
+   "rv": 1.8,
+   "rsi": 33.0,
+   "sig": null
+  },
+  {
+   "t": "TERA",
+   "m": "UK small",
+   "n": "Neoterra Group",
+   "pxs": "1.55p",
+   "d1": 10.7,
+   "d5": 87.9,
+   "fromHi": -67.5,
+   "rv": 3.2,
+   "rsi": 73.0,
+   "sig": null
+  },
+  {
+   "t": "TSLA",
+   "m": "US Large",
+   "n": "Tesla, Inc.",
+   "pxs": "$368.31",
+   "d1": -10.3,
+   "d5": -11.0,
+   "fromHi": -26.2,
+   "rv": 1.8,
+   "rsi": 43.0,
+   "sig": null
+  },
+  {
+   "t": "JSE",
+   "m": "UK small",
+   "n": "Jadestone Energy",
+   "pxs": "40p",
+   "d1": 10.3,
+   "d5": 15.9,
+   "fromHi": -11.1,
+   "rv": 2.2,
+   "rsi": 64.0,
+   "sig": null,
+   "news": [
+    {
+     "h": "Response to Prima Energy’s Circular",
+     "pos": [],
+     "neg": [
+      "withdraw"
+     ],
+     "u": "https://www.investegate.co.uk/announcement/rns/jadestone-energy--jse/response-to-prima-energy-s-circular-/9912340"
+    }
+   ]
+  },
+  {
+   "t": "MMSI",
+   "m": "US",
+   "n": "Merit Medical Systems, Inc.",
+   "pxs": "$91.10",
+   "d1": 10.1,
+   "d5": 6.7,
+   "fromHi": -4.0,
+   "rv": 2.5,
+   "rsi": 61.0,
+   "sig": null
+  },
+  {
+   "t": "FUTR",
+   "m": "UK small",
+   "n": "Future",
+   "pxs": "271p",
+   "d1": 9.6,
+   "d5": 6.6,
+   "fromHi": -55.2,
+   "rv": 1.8,
+   "rsi": 47.0,
+   "sig": null
+  },
+  {
+   "t": "HEX",
+   "m": "UK small",
+   "n": "Helix Exploration",
+   "pxs": "24.75p",
+   "d1": 9.5,
+   "d5": 7.6,
+   "fromHi": -47.9,
+   "rv": 4.7,
+   "rsi": 49.0,
+   "sig": null,
+   "news": [
+    {
+     "h": "Flowing Helium & Hydrogen Discovery at Ollie #1",
+     "pos": [],
+     "neg": [],
+     "u": "https://www.investegate.co.uk/announcement/rns/helix-exploration--hex/flowing-helium-hydrogen-discovery-at-ollie-1/9910908"
+    }
+   ]
+  },
+  {
+   "t": "ENSI",
+   "m": "UK small",
+   "n": "Ensilica",
+   "pxs": "87p",
+   "d1": 9.4,
+   "d5": 13.0,
+   "fromHi": -31.0,
+   "rv": 1.7,
+   "rsi": 67.0,
+   "sig": null
+  },
+  {
+   "t": "QDEL",
+   "m": "US",
+   "n": "QuidelOrtho",
+   "pxs": "$9.73",
+   "d1": 9.1,
+   "d5": 12.7,
+   "fromHi": -72.7,
+   "rv": 1.6,
+   "rsi": 47.0,
+   "sig": null
+  },
+  {
+   "t": "IGP",
+   "m": "UK small",
+   "n": "Intercede Group",
+   "pxs": "198p",
+   "d1": 7.0,
+   "d5": 17.5,
+   "fromHi": 2.9,
+   "rv": 5.2,
+   "rsi": 77.0,
    "sig": "Breaking out",
    "news": [
     {
-     "h": "Director/PDMR Shareholding",
+     "h": "AI and Post-Quantum Cryptography Update",
      "pos": [],
      "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/severfield--sfr/director-pdmr-shareholding/9908306"
-    },
-    {
-     "h": "Correction: Director/PDMR Shareholding",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/severfield--sfr/correction-director-pdmr-shareholding/9905859"
+     "u": "https://www.investegate.co.uk/announcement/rns/intercede-group--igp/ai-and-post-quantum-cryptography-update/9910946"
     }
    ]
+  },
+  {
+   "t": "WXBT",
+   "m": "UK small",
+   "n": "WISDOMTREE PHYSICAL BITCOIN",
+   "pxs": "872p",
+   "d1": -6.4,
+   "d5": -19.1,
+   "fromHi": -49.8,
+   "rv": 5.7,
+   "rsi": 21.0,
+   "sig": "Oversold"
+  },
+  {
+   "t": "CAPD",
+   "m": "UK small",
+   "n": "Capital Limited Di",
+   "pxs": "94.8p",
+   "d1": -6.1,
+   "d5": -5.0,
+   "fromHi": -40.4,
+   "rv": 3.0,
+   "rsi": 34.0,
+   "sig": null,
+   "news": [
+    {
+     "h": "Statement Regarding Security Incident at Reko Diq",
+     "pos": [],
+     "neg": [],
+     "u": "https://www.investegate.co.uk/announcement/rns/capital-limited-di---capd/statement-regarding-security-incident-at-reko-diq/9910903"
+    }
+   ]
+  },
+  {
+   "t": "WSBN",
+   "m": "UK small",
+   "n": "Wishbone Gold Di",
+   "pxs": "15.75p",
+   "d1": -6.0,
+   "d5": -25.0,
+   "fromHi": -87.4,
+   "rv": 2.1,
+   "rsi": 57.0,
+   "sig": null
+  },
+  {
+   "t": "JEMA",
+   "m": "UK small",
+   "n": "Jpmorgan Emerging Europe Middle East Africa Securities",
+   "pxs": "238p",
+   "d1": 5.8,
+   "d5": -4.4,
+   "fromHi": -17.4,
+   "rv": 3.4,
+   "rsi": 47.0,
+   "sig": null
+  },
+  {
+   "t": "AVCT",
+   "m": "UK small",
+   "n": "Avacta Group",
+   "pxs": "52.8p",
+   "d1": -5.7,
+   "d5": -7.4,
+   "fromHi": -42.6,
+   "rv": 1.5,
+   "rsi": 40.0,
+   "sig": null
+  },
+  {
+   "t": "ACRM",
+   "m": "UK small",
+   "n": "Acuity Rm Group",
+   "pxs": "1.35p",
+   "d1": -5.3,
+   "d5": -10.0,
+   "fromHi": -25.8,
+   "rv": 2.0,
+   "rsi": 34.0,
+   "sig": "Oversold"
+  },
+  {
+   "t": "VTY",
+   "m": "FTSE",
+   "n": "Vistry Group",
+   "pxs": "62.55p",
+   "d1": 5.1,
+   "d5": 22.0,
+   "fromHi": -91.6,
+   "rv": 2.7,
+   "rsi": 19.0,
+   "sig": null
+  },
+  {
+   "t": "TBTG",
+   "m": "UK small",
+   "n": "The Beauty Tech Group Plc",
+   "pxs": "522p",
+   "d1": 5.0,
+   "d5": 8.1,
+   "fromHi": -6.8,
+   "rv": 1.6,
+   "rsi": 60.0,
+   "sig": null
+  }
+ ],
+ "breakouts": [
+  {
+   "t": "IGP",
+   "m": "UK small",
+   "n": "Intercede Group",
+   "pxs": "198p",
+   "d1": 7.0,
+   "d5": 17.5,
+   "fromHi": 2.9,
+   "rv": 5.2,
+   "rsi": 77.0,
+   "sig": "Breaking out",
+   "news": [
+    {
+     "h": "AI and Post-Quantum Cryptography Update",
+     "pos": [],
+     "neg": [],
+     "u": "https://www.investegate.co.uk/announcement/rns/intercede-group--igp/ai-and-post-quantum-cryptography-update/9910946"
+    }
+   ]
+  },
+  {
+   "t": "GATC",
+   "m": "AIM",
+   "n": "Gattaca",
+   "pxs": "180p",
+   "d1": 4.3,
+   "d5": 7.8,
+   "fromHi": 1.1,
+   "rv": 2.8,
+   "rsi": 76.0,
+   "sig": "Breaking out"
+  },
+  {
+   "t": "HSX",
+   "m": "FTSE",
+   "n": "Hiscox",
+   "pxs": "2,012p",
+   "d1": 0.5,
+   "d5": 2.5,
+   "fromHi": 0.2,
+   "rv": 2.9,
+   "rsi": 64.0,
+   "sig": "Breaking out"
+  },
+  {
+   "t": "ACSO",
+   "m": "UK small",
+   "n": "Accesso Technology Group",
+   "pxs": "384p",
+   "d1": 3.2,
+   "d5": 3.9,
+   "fromHi": 1.1,
+   "rv": 1.9,
+   "rsi": 83.0,
+   "sig": "Breaking out"
   }
  ],
  "testing": [
   {
-   "t": "ABM",
+   "t": "CON",
    "m": "US",
-   "n": "ABM Industries, Inc.",
-   "pxs": "$55.63",
-   "d1": 1.6,
-   "d5": 0.6,
-   "fromHi": -0.1,
-   "rv": 0.9,
-   "rsi": 62.0,
-   "sig": "Testing"
-  },
-  {
-   "t": "AMGN",
-   "m": "US Large",
-   "n": "Amgen",
-   "pxs": "$485.35",
-   "d1": 1.6,
-   "d5": 2.4,
-   "fromHi": -0.1,
+   "n": "Concentra Group Holdings Parent, Inc.",
+   "pxs": "$44.62",
+   "d1": 0.3,
+   "d5": 3.7,
+   "fromHi": -0.0,
    "rv": 0.8,
-   "rsi": 63.0,
+   "rsi": 64.0,
    "sig": "Testing"
   },
   {
-   "t": "SJM",
+   "t": "SN",
    "m": "US Large",
-   "n": "J.M. Smucker Company (The)",
-   "pxs": "$136.16",
-   "d1": 2.7,
-   "d5": 7.3,
-   "fromHi": -0.1,
-   "rv": 1.2,
-   "rsi": 60.0,
-   "sig": "Testing"
-  },
-  {
-   "t": "CCEP",
-   "m": "US Large",
-   "n": "Coca-Cola Europacific Partners",
-   "pxs": "$121.01",
-   "d1": 0.0,
-   "d5": 2.5,
-   "fromHi": -0.1,
+   "n": "SharkNinja",
+   "pxs": "$263.98",
+   "d1": 0.5,
+   "d5": 12.0,
+   "fromHi": -0.0,
    "rv": 0.7,
-   "rsi": 65.0,
+   "rsi": 76.0,
    "sig": "Testing"
   },
   {
-   "t": "PIN",
+   "t": "CPG",
    "m": "FTSE",
-   "n": "Pantheon International",
-   "pxs": "414p",
-   "d1": 0.1,
-   "d5": 2.4,
-   "fromHi": -0.1,
-   "rv": 0.2,
-   "rsi": 77.0,
+   "n": "Compass Group",
+   "pxs": "37.12p",
+   "d1": 0.5,
+   "d5": 4.4,
+   "fromHi": -0.0,
+   "rv": 1.0,
+   "rsi": 73.0,
    "sig": "Testing"
   },
   {
-   "t": "CTEC",
-   "m": "FTSE",
-   "n": "Convatec",
-   "pxs": "279p",
-   "d1": -0.1,
+   "t": "NATL",
+   "m": "US",
+   "n": "NCR Atleos",
+   "pxs": "$50.06",
+   "d1": 0.4,
    "d5": 1.2,
    "fromHi": -0.1,
    "rv": 0.6,
@@ -675,172 +489,265 @@
    "sig": "Testing"
   },
   {
-   "t": "NATL",
-   "m": "US",
-   "n": "NCR Atleos",
-   "pxs": "$49.86",
-   "d1": 1.3,
-   "d5": 0.5,
-   "fromHi": -0.3,
-   "rv": 1.1,
-   "rsi": 70.0,
-   "sig": "Testing"
-  },
-  {
-   "t": "TFX",
-   "m": "US",
-   "n": "Teleflex",
-   "pxs": "$168.94",
-   "d1": 2.7,
-   "d5": 0.4,
-   "fromHi": -0.3,
-   "rv": 1.0,
-   "rsi": 69.0,
-   "sig": "Testing"
-  },
-  {
-   "t": "EW",
+   "t": "CCEP",
    "m": "US Large",
-   "n": "Edwards Lifesciences",
-   "pxs": "$107.67",
-   "d1": 2.6,
-   "d5": 1.6,
-   "fromHi": -0.3,
-   "rv": 1.3,
-   "rsi": 68.0,
-   "sig": "Testing"
-  },
-  {
-   "t": "LH",
-   "m": "US Large",
-   "n": "Labcorp",
-   "pxs": "$381.83",
-   "d1": 1.4,
-   "d5": 3.1,
-   "fromHi": -0.3,
-   "rv": 0.7,
-   "rsi": 66.0,
-   "sig": "Testing"
-  },
-  {
-   "t": "PTC",
-   "m": "US Large",
-   "n": "PTC Inc.",
-   "pxs": "$196.50",
-   "d1": -0.1,
-   "d5": -0.2,
-   "fromHi": -0.3,
-   "rv": 0.4,
+   "n": "Coca-Cola Europacific Partners",
+   "pxs": "$122.24",
+   "d1": 1.0,
+   "d5": 4.9,
+   "fromHi": -0.1,
+   "rv": 0.6,
    "rsi": 67.0,
    "sig": "Testing"
   },
   {
-   "t": "DGX",
-   "m": "US Large",
-   "n": "Quest Diagnostics",
-   "pxs": "$270.37",
-   "d1": 2.2,
-   "d5": 2.7,
-   "fromHi": -0.3,
-   "rv": 0.9,
+   "t": "EDIN",
+   "m": "FTSE",
+   "n": "Edinburgh Investment Trust",
+   "pxs": "887p",
+   "d1": 0.1,
+   "d5": 2.8,
+   "fromHi": -0.1,
+   "rv": 0.5,
    "rsi": 66.0,
+   "sig": "Testing"
+  },
+  {
+   "t": "FGT",
+   "m": "FTSE",
+   "n": "Finsbury Growth & Income Trust",
+   "pxs": "914p",
+   "d1": 0.6,
+   "d5": 2.8,
+   "fromHi": -0.1,
+   "rv": 0.6,
+   "rsi": 70.0,
+   "sig": "Testing"
+  },
+  {
+   "t": "CRDA",
+   "m": "FTSE",
+   "n": "Croda International",
+   "pxs": "4,053p",
+   "d1": 0.8,
+   "d5": 4.6,
+   "fromHi": -0.1,
+   "rv": 0.9,
+   "rsi": 73.0,
+   "sig": "Testing"
+  },
+  {
+   "t": "IHG",
+   "m": "FTSE",
+   "n": "IHG Hotels & Resorts",
+   "pxs": "182p",
+   "d1": 1.7,
+   "d5": 3.9,
+   "fromHi": -0.1,
+   "rv": 0.8,
+   "rsi": 62.0,
+   "sig": "Testing"
+  },
+  {
+   "t": "OGN",
+   "m": "US",
+   "n": "Organon & Co.",
+   "pxs": "$13.94",
+   "d1": 0.0,
+   "d5": 0.1,
+   "fromHi": -0.2,
+   "rv": 0.9,
+   "rsi": 63.0,
+   "sig": "Testing"
+  },
+  {
+   "t": "EZJ",
+   "m": "FTSE",
+   "n": "EasyJet",
+   "pxs": "695p",
+   "d1": 0.1,
+   "d5": 0.8,
+   "fromHi": -0.2,
+   "rv": 0.2,
+   "rsi": 69.0,
+   "sig": "Testing"
+  },
+  {
+   "t": "KYGA",
+   "m": "UK small",
+   "n": "Kerry Group A Shares Cdi",
+   "pxs": "110p",
+   "d1": 0.9,
+   "d5": 3.8,
+   "fromHi": -0.2,
+   "rv": 1.8,
+   "rsi": 69.0,
    "sig": "Testing"
   }
  ],
  "oversold": [
   {
-   "t": "VTY",
-   "m": "FTSE",
-   "n": "Vistry Group",
-   "pxs": "58.75p",
-   "d1": 9.8,
-   "d5": -70.6,
-   "fromHi": -92.1,
-   "rv": 3.4,
-   "rsi": 17.0,
+   "t": "MPL",
+   "m": "UK small",
+   "n": "Mercantile Ports Logistics Limited",
+   "pxs": "0.675p",
+   "d1": -12.9,
+   "d5": -73.5,
+   "fromHi": -86.3,
+   "rv": 2.0,
+   "rsi": 29.0,
+   "sig": "Oversold"
+  },
+  {
+   "t": "FAR",
+   "m": "UK small",
+   "n": "Ferro Alloy Resources Limited Npv",
+   "pxs": "1.58p",
+   "d1": -4.5,
+   "d5": -44.9,
+   "fromHi": -84.2,
+   "rv": 2.1,
+   "rsi": 11.0,
    "sig": "Oversold"
   },
   {
    "t": "RGG",
    "m": "UK small",
    "n": "Rentguarantor Holdings Plc",
-   "pxs": "57.5p",
-   "d1": 10.6,
-   "d5": -36.5,
-   "fromHi": -50.0,
-   "rv": 2.7,
-   "rsi": 21.0,
-   "sig": "Oversold",
-   "news": [
-    {
-     "h": "Directors’ Dealings",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/rentguarantor-holdings-plc--rgg/directors-dealings/9908539"
-    }
-   ]
-  },
-  {
-   "t": "ABR",
-   "m": "US",
-   "n": "Arbor Realty Trust",
-   "pxs": "$0.92",
-   "d1": -4.2,
-   "d5": -25.2,
-   "fromHi": -90.1,
-   "rv": 2.6,
+   "pxs": "57p",
+   "d1": -1.7,
+   "d5": -37.4,
+   "fromHi": -50.4,
+   "rv": 0.2,
    "rsi": 22.0,
    "sig": "Oversold"
   },
   {
-   "t": "CRST",
+   "t": "AMG",
    "m": "UK small",
-   "n": "Crest Nicholson Holdings",
-   "pxs": "33.85p",
-   "d1": 0.6,
-   "d5": -23.3,
-   "fromHi": -80.4,
-   "rv": 1.3,
-   "rsi": 17.0,
+   "n": "Atlas Metals Group Plc",
+   "pxs": "1.75p",
+   "d1": 0.0,
+   "d5": -22.2,
+   "fromHi": -91.9,
+   "rv": 0.1,
+   "rsi": 27.0,
+   "sig": "Oversold"
+  },
+  {
+   "t": "DLX",
+   "m": "US",
+   "n": "Deluxe Corporation",
+   "pxs": "$21.30",
+   "d1": 1.2,
+   "d5": -21.3,
+   "fromHi": -33.6,
+   "rv": 0.6,
+   "rsi": 34.0,
+   "sig": "Oversold"
+  },
+  {
+   "t": "MPAL",
+   "m": "UK small",
+   "n": "Medpal Ai Plc",
+   "pxs": "2.54p",
+   "d1": -16.7,
+   "d5": -20.6,
+   "fromHi": -68.6,
+   "rv": 3.1,
+   "rsi": 31.0,
+   "sig": "Oversold",
+   "news": [
+    {
+     "h": "November Trading Update",
+     "pos": [],
+     "neg": [
+      "placing",
+      "subscription"
+     ],
+     "u": "https://www.investegate.co.uk/announcement/rns/medpal-ai-plc--mpal/november-trading-update-/9910912"
+    }
+   ]
+  },
+  {
+   "t": "WXBT",
+   "m": "UK small",
+   "n": "WISDOMTREE PHYSICAL BITCOIN",
+   "pxs": "872p",
+   "d1": -6.4,
+   "d5": -19.1,
+   "fromHi": -49.8,
+   "rv": 5.7,
+   "rsi": 21.0,
+   "sig": "Oversold"
+  },
+  {
+   "t": "JSG",
+   "m": "FTSE",
+   "n": "Johnson Service Group",
+   "pxs": "123p",
+   "d1": -1.7,
+   "d5": -18.0,
+   "fromHi": -28.5,
+   "rv": 1.8,
+   "rsi": 24.0,
+   "sig": "Oversold"
+  },
+  {
+   "t": "SATL",
+   "m": "US",
+   "n": "Satellogic",
+   "pxs": "$2.30",
+   "d1": -5.4,
+   "d5": -17.1,
+   "fromHi": -80.9,
+   "rv": 0.6,
+   "rsi": 32.0,
+   "sig": "Oversold"
+  },
+  {
+   "t": "WPHO",
+   "m": "UK small",
+   "n": "Windar Photonics",
+   "pxs": "2.55p",
+   "d1": 0.0,
+   "d5": -16.4,
+   "fromHi": -95.0,
+   "rv": 2.5,
+   "rsi": 24.0,
    "sig": "Oversold"
   },
   {
    "t": "1947",
    "m": "UK small",
    "n": "1947 Oil Gas Plc",
-   "pxs": "6.25p",
-   "d1": 0.8,
-   "d5": -21.9,
-   "fromHi": -42.7,
-   "rv": 0.7,
-   "rsi": 12.0,
-   "sig": "Oversold",
-   "news": [
-    {
-     "h": "Company Update",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/1947-oil-gas-plc--1947/company-update/9903756"
-    }
-   ]
+   "pxs": "6.68p",
+   "d1": 2.8,
+   "d5": -16.3,
+   "fromHi": -38.7,
+   "rv": 2.9,
+   "rsi": 24.0,
+   "sig": "Oversold"
   },
   {
-   "t": "JSG",
-   "m": "FTSE",
-   "n": "Johnson Service Group",
-   "pxs": "124p",
-   "d1": -3.3,
-   "d5": -18.1,
-   "fromHi": -28.1,
-   "rv": 1.6,
-   "rsi": 23.0,
+   "t": "SALT",
+   "m": "UK small",
+   "n": "Microsalt",
+   "pxs": "11.5p",
+   "d1": -17.9,
+   "d5": -14.8,
+   "fromHi": -82.0,
+   "rv": 2.1,
+   "rsi": 24.0,
    "sig": "Oversold",
    "news": [
     {
-     "h": "Trading Update and FY27 Outlook",
+     "h": "Trading Update and Commercial Outlook",
      "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/johnson-service-group--jsg/trading-update-and-fy27-outlook/9903759"
+     "neg": [
+      "delay"
+     ],
+     "u": "https://www.investegate.co.uk/announcement/rns/microsalt--salt/trading-update-and-commercial-outlook/9910891"
     }
    ]
   },
@@ -850,17 +757,17 @@
    "n": "Hollywood Bowl Group",
    "pxs": "252p",
    "d1": -0.8,
-   "d5": -15.3,
-   "fromHi": -19.5,
-   "rv": 1.8,
-   "rsi": 25.0,
+   "d5": -14.0,
+   "fromHi": -19.4,
+   "rv": 1.5,
+   "rsi": 27.0,
    "sig": "Oversold",
    "news": [
     {
-     "h": "Final Results - Year ending 30 September 2026",
+     "h": "Director/PDMR Shareholding",
      "pos": [],
      "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/hollywood-bowl-group--bowl/final-results-year-ending-30-september-2026/9903824"
+     "u": "https://www.investegate.co.uk/announcement/rns/hollywood-bowl-group--bowl/director-pdmr-shareholding/9912742"
     }
    ]
   },
@@ -868,347 +775,181 @@
    "t": "SHOO",
    "m": "US",
    "n": "Steven Madden, Ltd.",
-   "pxs": "$34.59",
-   "d1": -1.6,
-   "d5": -15.1,
-   "fromHi": -30.4,
-   "rv": 1.1,
-   "rsi": 32.0,
-   "sig": "Oversold"
-  },
-  {
-   "t": "DXCM",
-   "m": "US Large",
-   "n": "DexCom",
-   "pxs": "$72.52",
-   "d1": 1.4,
-   "d5": -14.8,
-   "fromHi": -21.7,
-   "rv": 1.5,
-   "rsi": 35.0,
+   "pxs": "$33.45",
+   "d1": -3.3,
+   "d5": -12.9,
+   "fromHi": -32.7,
+   "rv": 0.7,
+   "rsi": 30.0,
    "sig": "Oversold"
   },
   {
    "t": "DUKE",
    "m": "UK small",
    "n": "Duke Royalty Limited",
-   "pxs": "15.25p",
-   "d1": -27.4,
-   "d5": -14.8,
-   "fromHi": -48.3,
-   "rv": 8.3,
-   "rsi": 31.0,
-   "sig": "Oversold",
-   "news": [
-    {
-     "h": "Interim Dividend and Dividend Declaration",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/duke-royalty-limited--duke/interim-dividend-and-dividend-declaration/9906364"
-    },
-    {
-     "h": "Interim Financial Results",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/duke-royalty-limited--duke/interim-financial-results-/9906235"
-    }
-   ]
-  },
-  {
-   "t": "WPHO",
-   "m": "UK small",
-   "n": "Windar Photonics",
-   "pxs": "2.6p",
-   "d1": -1.9,
-   "d5": -13.3,
-   "fromHi": -94.9,
-   "rv": 3.0,
-   "rsi": 25.0,
-   "sig": "Oversold",
-   "news": [
-    {
-     "h": "Trading and Product Update",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/windar-photonics--wpho/trading-and-product-update/9903840"
-    }
-   ]
-  },
-  {
-   "t": "CHH",
-   "m": "UK small",
-   "n": "Churchill China",
-   "pxs": "300p",
+   "pxs": "16p",
    "d1": 0.0,
-   "d5": -13.0,
-   "fromHi": -34.8,
-   "rv": 1.2,
-   "rsi": 16.0,
-   "sig": "Oversold"
-  },
-  {
-   "t": "CUBI",
-   "m": "US",
-   "n": "Customers Bancorp, Inc.",
-   "pxs": "$71.83",
-   "d1": -2.2,
    "d5": -12.8,
-   "fromHi": -19.8,
-   "rv": 3.8,
-   "rsi": 26.0,
-   "sig": "Oversold"
-  },
-  {
-   "t": "BKG",
-   "m": "FTSE",
-   "n": "Berkeley Group Holdings",
-   "pxs": "3,030p",
-   "d1": 3.0,
-   "d5": -12.8,
-   "fromHi": -31.8,
+   "fromHi": -45.8,
    "rv": 1.5,
-   "rsi": 28.0,
-   "sig": "Oversold",
-   "news": [
-    {
-     "h": "Trading Statement",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/berkeley-group-holdings-the---bkg/trading-statement/9903747"
-    }
-   ]
-  },
-  {
-   "t": "ECOB",
-   "m": "UK small",
-   "n": "Eco Buildings Group Plc",
-   "pxs": "8.5p",
-   "d1": -8.1,
-   "d5": -12.8,
-   "fromHi": -54.1,
-   "rv": 4.6,
-   "rsi": 20.0,
-   "sig": "Oversold",
-   "news": [
-    {
-     "h": "New Manufacturing Line Installation Underway",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/eco-buildings-group-plc--ecob/new-manufacturing-line-installation-underway/9908566"
-    }
-   ]
+   "rsi": 35.0,
+   "sig": "Oversold"
   }
  ],
  "watchlistAlerts": [
   {
-   "t": "AMP",
+   "t": "80M",
    "m": "AIM",
-   "n": "Ampeak Energy",
-   "pxs": "1.6p",
-   "d1": 14.3,
-   "d5": 28.0,
-   "fromHi": -56.8,
-   "rv": 1.2,
-   "rsi": 52.0,
+   "n": "80 Mile",
+   "pxs": "0.63p",
+   "d1": -3.5,
+   "d5": -3.4,
+   "fromHi": -64.9,
+   "rv": 0.4,
+   "rsi": 34.0,
    "sig": null
   },
   {
    "t": "EDX",
    "m": "AIM",
    "n": "EDX Medical",
-   "pxs": "6.25p",
-   "d1": -7.4,
-   "d5": -19.4,
-   "fromHi": -51.9,
-   "rv": 3.8,
-   "rsi": 28.0,
-   "sig": null
-  },
-  {
-   "t": "FIN",
-   "m": "AIM",
-   "n": "Finseta",
-   "pxs": "7.5p",
-   "d1": -5.1,
-   "d5": -6.2,
-   "fromHi": -53.1,
-   "rv": 0.0,
-   "rsi": 53.0,
-   "sig": null
-  },
-  {
-   "t": "FORG",
-   "m": "AIM",
-   "n": "Forgent",
-   "pxs": "0.008p",
-   "d1": 14.3,
-   "d5": 14.3,
-   "fromHi": -96.0,
-   "rv": 0.2,
-   "rsi": 48.0,
+   "pxs": "5.75p",
+   "d1": -8.0,
+   "d5": -14.8,
+   "fromHi": -55.8,
+   "rv": 1.8,
+   "rsi": 23.0,
    "sig": null
   },
   {
    "t": "FUM",
    "m": "AIM",
    "n": "Futura Medical",
-   "pxs": "0.2p",
-   "d1": -4.8,
-   "d5": -4.8,
+   "pxs": "0.199p",
+   "d1": -21.8,
+   "d5": -0.3,
    "fromHi": -88.6,
    "rv": 0.6,
    "rsi": 48.0,
    "sig": null
   },
   {
-   "t": "IXI",
+   "t": "GATC",
    "m": "AIM",
-   "n": "IXICO",
-   "pxs": "13.5p",
-   "d1": 8.0,
-   "d5": 8.0,
-   "fromHi": -20.6,
-   "rv": 0.6,
-   "rsi": 70.0,
+   "n": "Gattaca",
+   "pxs": "180p",
+   "d1": 4.3,
+   "d5": 7.8,
+   "fromHi": 1.1,
+   "rv": 2.8,
+   "rsi": 76.0,
+   "sig": "Breaking out"
+  },
+  {
+   "t": "ITM",
+   "m": "AIM",
+   "n": "ITM Power",
+   "pxs": "63p",
+   "d1": -3.3,
+   "d5": -2.9,
+   "fromHi": -71.3,
+   "rv": 0.7,
+   "rsi": 38.0,
    "sig": null
   },
   {
-   "t": "LDG",
+   "t": "IXI",
    "m": "AIM",
-   "n": "Logistics Development Group",
-   "pxs": "22.25p",
-   "d1": -7.3,
-   "d5": -8.2,
-   "fromHi": -11.0,
-   "rv": 4.3,
-   "rsi": 41.0,
-   "sig": null,
-   "news": [
-    {
-     "h": "Disclosure Table",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/logistics-development-group--ldg/disclosure-table/9908005"
-    },
-    {
-     "h": "No intention to make an offer for LDG",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/logistics-development-group--ldg/no-intention-to-make-an-offer-for-ldg/9907990"
-    }
-   ]
+   "n": "IXICO",
+   "pxs": "15.5p",
+   "d1": 8.8,
+   "d5": 24.0,
+   "fromHi": -8.8,
+   "rv": 2.5,
+   "rsi": 82.0,
+   "sig": null
   },
   {
-   "t": "LORD",
+   "t": "LIT",
    "m": "AIM",
-   "n": "Lords Group Trading",
-   "pxs": "4.75p",
-   "d1": -7.8,
-   "d5": -22.8,
-   "fromHi": -82.4,
-   "rv": 3.3,
-   "rsi": 11.0,
+   "n": "Litigation Capital Mgmt",
+   "pxs": "0.702p",
+   "d1": 8.0,
+   "d5": 40.4,
+   "fromHi": -94.6,
+   "rv": 0.2,
+   "rsi": 55.0,
    "sig": null
   },
   {
    "t": "QED",
    "m": "AIM",
    "n": "Quadrise",
-   "pxs": "1.64p",
-   "d1": -6.3,
-   "d5": -21.9,
-   "fromHi": -53.5,
-   "rv": 0.0,
-   "rsi": 50.0,
+   "pxs": "1.56p",
+   "d1": -8.2,
+   "d5": 4.0,
+   "fromHi": -55.7,
+   "rv": 0.1,
+   "rsi": 48.0,
    "sig": null
   },
   {
-   "t": "SWG",
+   "t": "ZOO",
    "m": "AIM",
-   "n": "Shearwater Group",
-   "pxs": "76p",
-   "d1": 8.6,
-   "d5": 14.3,
-   "fromHi": 1.3,
-   "rv": 8.7,
-   "rsi": 78.0,
-   "sig": "Breaking out",
-   "news": [
-    {
-     "h": "Capital Reduction approved by High Court",
-     "pos": [
-      "buyback"
-     ],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/shearwater-group--swg/capital-reduction-approved-by-high-court/9903784"
-    }
-   ]
+   "n": "Zoo Digital",
+   "pxs": "13p",
+   "d1": -3.7,
+   "d5": -7.1,
+   "fromHi": -31.6,
+   "rv": 1.8,
+   "rsi": 37.0,
+   "sig": null
   },
   {
-   "t": "ZIOC",
-   "m": "AIM",
-   "n": "Zanaga Iron Ore",
-   "pxs": "2.38p",
-   "d1": 14.4,
-   "d5": 5.1,
-   "fromHi": -76.0,
-   "rv": 1.3,
-   "rsi": 51.0,
-   "sig": null,
-   "news": [
-    {
-     "h": "TR-1: Notification of major holdings",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/zanaga-iron-ore-co-ltd-di---zioc/tr-1-notification-of-major-holdings/9908289"
-    }
-   ]
-  },
-  {
-   "t": "MNO",
+   "t": "CWR",
    "m": "FTSE",
-   "n": "Meridian Mining",
-   "pxs": "81.8p",
-   "d1": 5.1,
-   "d5": 12.1,
-   "fromHi": -38.5,
-   "rv": 0.2,
-   "rsi": 49.0,
+   "n": "Ceres Power",
+   "pxs": "247p",
+   "d1": -5.5,
+   "d5": 0.5,
+   "fromHi": -71.7,
+   "rv": 1.0,
+   "rsi": 45.0,
    "sig": null
   },
   {
-   "t": "GLE",
+   "t": "FXPO",
    "m": "UK Main",
-   "n": "MJ Gleeson",
-   "pxs": "220p",
-   "d1": -3.3,
-   "d5": -10.6,
-   "fromHi": -49.4,
-   "rv": 0.8,
-   "rsi": 28.0,
-   "sig": null
-  },
-  {
-   "t": "AAON",
-   "m": "US",
-   "n": "AAON",
-   "pxs": "$78.44",
-   "d1": -7.2,
-   "d5": 3.3,
-   "fromHi": -47.9,
-   "rv": 1.4,
-   "rsi": 52.0,
+   "n": "Ferrexpo",
+   "pxs": "28.06p",
+   "d1": -3.6,
+   "d5": 2.0,
+   "fromHi": -67.8,
+   "rv": 0.7,
+   "rsi": 49.0,
    "sig": null
   },
   {
    "t": "AEHR",
    "m": "US",
    "n": "Aehr Test Systems",
-   "pxs": "$51.43",
-   "d1": -10.1,
-   "d5": 18.0,
-   "fromHi": -65.1,
+   "pxs": "$45.89",
+   "d1": -10.8,
+   "d5": -1.0,
+   "fromHi": -68.9,
    "rv": 0.6,
+   "rsi": 43.0,
+   "sig": null
+  },
+  {
+   "t": "AMRC",
+   "m": "US",
+   "n": "Ameresco",
+   "pxs": "$21.55",
+   "d1": -7.0,
+   "d5": -2.0,
+   "fromHi": -42.0,
+   "rv": 0.4,
    "rsi": 47.0,
    "sig": null
   },
@@ -1216,187 +957,235 @@
    "t": "BV",
    "m": "US",
    "n": "BrightView",
-   "pxs": "$10.26",
-   "d1": 9.5,
-   "d5": 14.1,
-   "fromHi": -31.6,
-   "rv": 3.3,
-   "rsi": 57.0,
+   "pxs": "$9.94",
+   "d1": -3.1,
+   "d5": 11.6,
+   "fromHi": -33.7,
+   "rv": 2.1,
+   "rsi": 52.0,
    "sig": null
   },
   {
    "t": "BW",
    "m": "US",
    "n": "Babcock & Wilcox",
-   "pxs": "$4.48",
-   "d1": -9.5,
-   "d5": 10.6,
-   "fromHi": -79.7,
+   "pxs": "$4.05",
+   "d1": -9.7,
+   "d5": -6.8,
+   "fromHi": -81.6,
    "rv": 0.7,
-   "rsi": 50.0,
+   "rsi": 45.0,
    "sig": null
   },
   {
    "t": "ETON",
    "m": "US",
    "n": "Eton Pharmaceuticals",
-   "pxs": "$72.16",
-   "d1": 6.9,
-   "d5": 7.9,
-   "fromHi": 2.2,
-   "rv": 2.4,
-   "rsi": 68.0,
-   "sig": "Breaking out"
+   "pxs": "$61.54",
+   "d1": -14.7,
+   "d5": -5.5,
+   "fromHi": -15.3,
+   "rv": 3.4,
+   "rsi": 49.0,
+   "sig": null
   },
   {
    "t": "FORM",
    "m": "US",
    "n": "FormFactor",
-   "pxs": "$79.83",
-   "d1": -7.8,
-   "d5": 7.3,
-   "fromHi": -50.2,
+   "pxs": "$76.46",
+   "d1": -4.2,
+   "d5": -5.1,
+   "fromHi": -52.3,
    "rv": 0.4,
-   "rsi": 45.0,
+   "rsi": 42.0,
    "sig": null
   },
   {
-   "t": "PEPG",
+   "t": "FROG",
    "m": "US",
-   "n": "PepGen",
-   "pxs": "$4.43",
-   "d1": 5.6,
-   "d5": 4.6,
-   "fromHi": -43.1,
-   "rv": 0.4,
-   "rsi": 63.0,
+   "n": "JFrog",
+   "pxs": "$111.31",
+   "d1": -7.3,
+   "d5": -4.8,
+   "fromHi": -9.3,
+   "rv": 1.0,
+   "rsi": 53.0,
    "sig": null
   },
   {
-   "t": "SANM",
+   "t": "JBI",
    "m": "US",
-   "n": "Sanmina",
-   "pxs": "$153.94",
-   "d1": -7.1,
-   "d5": 6.0,
-   "fromHi": -46.7,
+   "n": "Janus International",
+   "pxs": "$3.68",
+   "d1": -6.5,
+   "d5": -5.5,
+   "fromHi": -50.7,
+   "rv": 0.6,
+   "rsi": 44.0,
+   "sig": null
+  },
+  {
+   "t": "MLYS",
+   "m": "US",
+   "n": "Mineralys Therapeutics",
+   "pxs": "$14.27",
+   "d1": -3.2,
+   "d5": -10.0,
+   "fromHi": -63.6,
+   "rv": 0.6,
+   "rsi": 37.0,
+   "sig": null
+  },
+  {
+   "t": "PAYS",
+   "m": "US",
+   "n": "Paysign",
+   "pxs": "$13.29",
+   "d1": 5.1,
+   "d5": 15.0,
+   "fromHi": -17.7,
    "rv": 0.9,
-   "rsi": 47.0,
+   "rsi": 62.0,
+   "sig": null
+  },
+  {
+   "t": "PONY",
+   "m": "US",
+   "n": "Pony AI",
+   "pxs": "$2.99",
+   "d1": -4.2,
+   "d5": -11.0,
+   "fromHi": -83.1,
+   "rv": 0.7,
+   "rsi": 23.0,
    "sig": null
   },
   {
    "t": "SATL",
    "m": "US",
    "n": "Satellogic",
-   "pxs": "$2.42",
-   "d1": -10.8,
-   "d5": -8.5,
-   "fromHi": -79.8,
-   "rv": 0.5,
-   "rsi": 34.0,
+   "pxs": "$2.30",
+   "d1": -5.4,
+   "d5": -17.1,
+   "fromHi": -80.9,
+   "rv": 0.6,
+   "rsi": 32.0,
+   "sig": "Oversold"
+  },
+  {
+   "t": "SENS",
+   "m": "US",
+   "n": "Senseonics",
+   "pxs": "$9.50",
+   "d1": 7.3,
+   "d5": 8.0,
+   "fromHi": -32.0,
+   "rv": 0.7,
+   "rsi": 54.0,
+   "sig": null
+  },
+  {
+   "t": "SEZL",
+   "m": "US",
+   "n": "Sezzle",
+   "pxs": "$158.55",
+   "d1": 5.1,
+   "d5": 7.5,
+   "fromHi": -19.0,
+   "rv": 0.7,
+   "rsi": 60.0,
    "sig": null
   },
   {
    "t": "TLS",
    "m": "US",
    "n": "Telos",
-   "pxs": "$10.00",
-   "d1": 5.3,
-   "d5": 16.4,
-   "fromHi": 2.1,
-   "rv": 1.0,
-   "rsi": 81.0,
-   "sig": null
-  },
-  {
-   "t": "ZIP",
-   "m": "US",
-   "n": "ZipRecruiter",
-   "pxs": "$6.70",
-   "d1": 5.2,
-   "d5": 5.0,
-   "fromHi": -4.1,
-   "rv": 1.1,
-   "rsi": 63.0,
+   "pxs": "$9.43",
+   "d1": -5.7,
+   "d5": 7.6,
+   "fromHi": -6.7,
+   "rv": 1.2,
+   "rsi": 71.0,
    "sig": null
   },
   {
    "t": "AMD",
    "m": "US Large",
    "n": "Advanced Micro Devices",
-   "pxs": "$451.14",
-   "d1": -8.0,
-   "d5": 6.3,
-   "fromHi": -31.5,
-   "rv": 1.1,
-   "rsi": 46.0,
-   "sig": null
-  },
-  {
-   "t": "AVGO",
-   "m": "US Large",
-   "n": "Broadcom",
-   "pxs": "$317.18",
-   "d1": -7.8,
-   "d5": 1.5,
-   "fromHi": -35.9,
-   "rv": 1.1,
-   "rsi": 46.0,
+   "pxs": "$429.05",
+   "d1": -4.9,
+   "d5": 0.3,
+   "fromHi": -34.8,
+   "rv": 0.6,
+   "rsi": 43.0,
    "sig": null
   },
   {
    "t": "CRWV",
    "m": "US Large",
    "n": "CoreWeave",
-   "pxs": "$47.94",
-   "d1": -12.2,
-   "d5": 8.6,
-   "fromHi": -65.3,
+   "pxs": "$45.22",
+   "d1": -5.7,
+   "d5": -5.7,
+   "fromHi": -67.3,
    "rv": 0.9,
-   "rsi": 45.0,
+   "rsi": 43.0,
    "sig": null
   },
   {
-   "t": "NVDA",
+   "t": "GFL",
    "m": "US Large",
-   "n": "Nvidia",
-   "pxs": "$138.81",
-   "d1": -7.8,
-   "d5": -7.8,
-   "fromHi": -43.0,
-   "rv": 1.6,
-   "rsi": 35.0,
+   "n": "GFL Environmental",
+   "pxs": "$41.56",
+   "d1": -3.3,
+   "d5": -2.4,
+   "fromHi": -10.8,
+   "rv": 0.7,
+   "rsi": 42.0,
    "sig": null
   },
   {
-   "t": "RKLB",
+   "t": "NET",
    "m": "US Large",
-   "n": "Rocket Lab",
-   "pxs": "$55.93",
-   "d1": -7.0,
-   "d5": 9.9,
-   "fromHi": -63.0,
-   "rv": 0.6,
-   "rsi": 50.0,
+   "n": "Cloudflare",
+   "pxs": "$362.30",
+   "d1": -5.7,
+   "d5": 9.2,
+   "fromHi": -6.9,
+   "rv": 1.1,
+   "rsi": 62.0,
    "sig": null
   }
  ],
  "rnsKeywordHits": [
   {
-   "t": "DCC",
-   "h": "Irish Takeover Panel DCC ENERGY PLC",
-   "pos": [],
+   "t": "0NX3",
+   "h": "ASM share buyback update November 30 – Decemb...",
+   "pos": [
+    "buyback"
+   ],
    "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/irish-takeover-panel-dcc-energy-plc/9910555"
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/gnw/asm-international-nv--0nx3/asm-share-buyback-update-november-30-decemb-/9912938"
   },
   {
-   "t": "DCC",
-   "h": "Irish Takeover Panel - Form 38.5b - DCC Energy plc",
+   "t": "CABP",
+   "h": "Offer Update",
    "pos": [],
    "neg": [],
    "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/irish-takeover-panel-form-38-5b-dcc-energy-plc/9910094"
+   "u": "https://www.investegate.co.uk/announcement/rns/cab-payments-holdings-1-3p-wi---cabp/offer-update/9912926"
+  },
+  {
+   "t": "0Q4U",
+   "h": "Transactions under Novonesis’ share buyback p...",
+   "pos": [
+    "buyback"
+   ],
+   "neg": [],
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/gnw/novozymes-a-s--0q4u/transactions-under-novonesis-share-buyback-p-/9912466"
   },
   {
    "t": "DCC",
@@ -1404,7 +1193,37 @@
    "pos": [],
    "neg": [],
    "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/irish-takeover-panel-form-38-5a-dcc-energy-plc/9910089"
+   "u": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/irish-takeover-panel-form-38-5a-dcc-energy-plc/9912460"
+  },
+  {
+   "t": "0QIU",
+   "h": "Novo Nordisk A/S - share repurchase programme",
+   "pos": [
+    "share repurchase"
+   ],
+   "neg": [],
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/gnw/novo-nordisk-a-s-class-b--0qiu/novo-nordisk-a-s-share-repurchase-programme/9912417"
+  },
+  {
+   "t": "MYSE",
+   "h": "Proposal on Share Repurchase",
+   "pos": [
+    "share repurchase"
+   ],
+   "neg": [],
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/rns/ming-yang-smart-energy-group-limited--myse/proposal-on-share-repurchase/9912125"
+  },
+  {
+   "t": "0MGE",
+   "h": "AL Sydbank A/S share buyback programme: trans...",
+   "pos": [
+    "buyback"
+   ],
+   "neg": [],
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/gnw/sydbank-a-s-sydbank-ord-shs--0mge/al-sydbank-a-s-share-buyback-programme-trans-/9912014"
   },
   {
    "t": "S32",
@@ -1414,88 +1233,91 @@
    ],
    "neg": [],
    "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/south32-limited-di---s32/daily-buy-back-notification/9909521"
+   "u": "https://www.investegate.co.uk/announcement/rns/south32-limited-di---s32/daily-buy-back-notification/9911924"
   },
   {
-   "t": "0OQJ",
-   "h": "Bekaert: Update on the Share Buyback Program ...",
+   "t": "TRB",
+   "h": "Suspension - Tribal Group plc",
+   "pos": [],
+   "neg": [
+    "suspension"
+   ],
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/rns/tribal-group--trb/suspension-tribal-group-plc/9911706"
+  },
+  {
+   "t": "BPM",
+   "h": "New Share Buyback Programme",
    "pos": [
     "buyback"
    ],
    "neg": [],
    "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/gnw/nv-bekaert-sa--0oqj/bekaert-update-on-the-share-buyback-program-/9909340"
+   "u": "https://www.investegate.co.uk/announcement/rns/b-p-marsh-partners--bpm/new-share-buyback-programme-/9911073"
   },
   {
-   "t": "UJO",
-   "h": "Retail Offer to raise up to £200,000",
+   "t": "AIRE",
+   "h": "Offer closure and delisting update for AIRE",
    "pos": [],
    "neg": [
-    "retail offer"
+    "delist"
    ],
    "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/union-jack-oil--ujo/retail-offer-to-raise-up-to-200-000-/9908831"
+   "u": "https://www.investegate.co.uk/announcement/rns/alternative-income-reit--aire/offer-closure-and-delisting-update-for-aire/9911070"
   },
   {
-   "t": "UJO",
-   "h": "Subscription of £0.6m and Retail Offer upto £0.2m",
+   "t": "FADL",
+   "h": "INCREASED OFFER FOR THE ACQUISITION OF FADEL",
+   "pos": [],
+   "neg": [],
+   "bid": true,
+   "u": "https://www.investegate.co.uk/announcement/rns/fadel-partners-inc--fadl/increased-offer-for-the-acquisition-of-fadel/9910919"
+  },
+  {
+   "t": "EEE",
+   "h": "ASX Offer Update & Restoration of Trading on AIM",
+   "pos": [],
+   "neg": [],
+   "bid": true,
+   "u": "https://www.investegate.co.uk/announcement/rns/empire-metals-limited-npv-di---eee/asx-offer-update-restoration-of-trading-on-aim/9910915"
+  },
+  {
+   "t": "AIRE",
+   "h": "Offer Closure and Delisting Timetable",
    "pos": [],
    "neg": [
-    "retail offer",
-    "subscription"
+    "delist"
    ],
    "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/union-jack-oil--ujo/subscription-of-0-6m-and-retail-offer-upto-0-2m/9908571"
+   "u": "https://www.investegate.co.uk/announcement/rns/alternative-income-reit--aire/offer-closure-and-delisting-timetable/9910901"
   },
   {
-   "t": "REL",
-   "h": "Non-Discretionary Share Buyback Programme",
+   "t": "BVA",
+   "h": "HR - Capital reduction - Share Buyback Program",
    "pos": [
     "buyback"
    ],
    "neg": [],
    "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/relx-plc--rel/non-discretionary-share-buyback-programme/9908557"
+   "u": "https://www.investegate.co.uk/announcement/rns/banco-bilbao-vizcaya-argentaria-sa--bva/hr-capital-reduction-share-buyback-program/9910802"
   },
   {
-   "t": "MKA",
-   "h": "CLOSING OF FUNDRAISE OF £7 MILLION",
+   "t": "SPI",
+   "h": "Scheme of Arrangement becomes effective",
    "pos": [],
-   "neg": [
-    "fundrais"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/mkango-resources--mka/closing-of-fundraise-of-7-million/9908552"
-  },
-  {
-   "t": "PXC",
-   "h": "Result of Retail Offer",
-   "pos": [],
-   "neg": [
-    "retail offer"
-   ],
+   "neg": [],
    "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/phoenix-copper-limited--pxc/result-of-retail-offer/9908524"
+   "u": "https://www.investegate.co.uk/announcement/rns/spire-healthcare-group--spi/scheme-of-arrangement-becomes-effective/9910797"
   },
   {
-   "t": "TGP",
-   "h": "c.$1.5m Contract Award in Azerbaijan",
+   "t": "0MGD",
+   "h": "Share repurchase programme: Transactions of w...",
    "pos": [
-    "contract award"
+    "share repurchase"
    ],
    "neg": [],
    "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/tekmar-group--tgp/c-1-5m-contract-award-in-azerbaijan/9908515"
-  },
-  {
-   "t": "LPA",
-   "h": "Four New Rail Contract Awards",
-   "pos": [
-    "contract award"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/lpa-group--lpa/four-new-rail-contract-awards/9908513"
+   "u": "https://www.investegate.co.uk/announcement/gnw/jyske-bank-a-s--0mgd/share-repurchase-programme-transactions-of-w-/9910782"
   }
  ]
 }
