@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 05:28 UTC",
+ "generated": "2026-12-08 07:14 UTC",
  "note": "Shortlist from the free auto-scan. Prices from Yahoo (delayed, end of day for the last bar). Verify before use.",
  "takeovers": {
   "added": [],
@@ -224,6 +224,18 @@
    "sig": null
   },
   {
+   "t": "WXBT",
+   "m": "UK small",
+   "n": "WISDOMTREE PHYSICAL BITCOIN",
+   "pxs": "932p",
+   "d1": -7.0,
+   "d5": -14.8,
+   "fromHi": -46.3,
+   "rv": 2.9,
+   "rsi": 24.0,
+   "sig": "Oversold"
+  },
+  {
    "t": "WSBN",
    "m": "UK small",
    "n": "Wishbone Gold Di",
@@ -277,6 +289,18 @@
    "fromHi": -74.6,
    "rv": 2.2,
    "rsi": 42.0,
+   "sig": null
+  },
+  {
+   "t": "XPF",
+   "m": "UK small",
+   "n": "XP FACTORY PLC",
+   "pxs": "15p",
+   "d1": 5.3,
+   "d5": 5.3,
+   "fromHi": -28.6,
+   "rv": 19.8,
+   "rsi": 65.0,
    "sig": null
   },
   {
@@ -624,6 +648,18 @@
    "sig": "Oversold"
   },
   {
+   "t": "WXBT",
+   "m": "UK small",
+   "n": "WISDOMTREE PHYSICAL BITCOIN",
+   "pxs": "932p",
+   "d1": -7.0,
+   "d5": -14.8,
+   "fromHi": -46.3,
+   "rv": 2.9,
+   "rsi": 24.0,
+   "sig": "Oversold"
+  },
+  {
    "t": "NVDA",
    "m": "US Large",
    "n": "Nvidia",
@@ -665,18 +701,6 @@
    "fromHi": -32.7,
    "rv": 0.9,
    "rsi": 30.0,
-   "sig": "Oversold"
-  },
-  {
-   "t": "ECOB",
-   "m": "UK small",
-   "n": "Eco Buildings Group Plc",
-   "pxs": "8.5p",
-   "d1": 0.0,
-   "d5": -12.8,
-   "fromHi": -54.1,
-   "rv": 1.5,
-   "rsi": 20.0,
    "sig": "Oversold"
   }
  ],
@@ -759,7 +783,15 @@
    "fromHi": -16.2,
    "rv": 0.7,
    "rsi": 76.0,
-   "sig": null
+   "sig": null,
+   "news": [
+    {
+     "h": "Financial Results for year ended 30 September 2026",
+     "pos": [],
+     "neg": [],
+     "u": "https://www.investegate.co.uk/announcement/rns/ixico--ixi/financial-results-for-year-ended-30-september-2026/9913210"
+    }
+   ]
   },
   {
    "t": "LIT",
@@ -1067,6 +1099,67 @@
   }
  ],
  "rnsKeywordHits": [
+  {
+   "t": "VIC",
+   "h": "Launch of Share Buyback Programme",
+   "pos": [
+    "buyback"
+   ],
+   "neg": [],
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/rns/victorian-plumbing-group--vic/launch-of-share-buyback-programme/9913279"
+  },
+  {
+   "t": "UJO",
+   "h": "Result of Retail Offer, Fundraising & Restoration",
+   "pos": [],
+   "neg": [
+    "fundrais",
+    "retail offer"
+   ],
+   "bid": true,
+   "u": "https://www.investegate.co.uk/announcement/rns/union-jack-oil--ujo/result-of-retail-offer-fundraising-restoration/9913263"
+  },
+  {
+   "t": "HTG",
+   "h": "Acceleration of $40m Share Buyback Programme",
+   "pos": [
+    "buyback"
+   ],
+   "neg": [],
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/rns/hunting--htg/acceleration-of-40m-share-buyback-programme/9913251"
+  },
+  {
+   "t": "NBB",
+   "h": "Extension of Retail Offer Closing Date",
+   "pos": [],
+   "neg": [
+    "retail offer"
+   ],
+   "bid": true,
+   "u": "https://www.investegate.co.uk/announcement/rns/norman-broadbent--nbb/extension-of-retail-offer-closing-date/9913224"
+  },
+  {
+   "t": "MET",
+   "h": "Subscription Shares Admission and Board Update",
+   "pos": [],
+   "neg": [
+    "subscription"
+   ],
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/rns/metir-plc--met/subscription-shares-admission-and-board-update-/9913221"
+  },
+  {
+   "t": "SNWS",
+   "h": "National Contract Win - Reach PLC",
+   "pos": [
+    "contract win"
+   ],
+   "neg": [],
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/rns/smiths-news--snws/national-contract-win-reach-plc-/9913173"
+  },
   {
    "t": "0NX3",
    "h": "ASM share buyback update November 30 – Decemb...",
