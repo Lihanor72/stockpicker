@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 02:10 UTC",
+ "generated": "2026-12-09 06:01 UTC",
  "note": "Shortlist from the free auto-scan. Prices from Yahoo (delayed, end of day for the last bar). Verify before use.",
  "takeovers": {
   "added": [],
@@ -7,6 +7,30 @@
   "new_offeror": []
  },
  "movers": [
+  {
+   "t": "COGT",
+   "m": "US",
+   "n": "Cogent Biosciences",
+   "pxs": "$26.20",
+   "d1": -31.9,
+   "d5": -32.4,
+   "fromHi": -39.6,
+   "rv": 8.7,
+   "rsi": 36.0,
+   "sig": null
+  },
+  {
+   "t": "SENS",
+   "m": "US",
+   "n": "Senseonics",
+   "pxs": "$12.08",
+   "d1": 27.2,
+   "d5": 34.5,
+   "fromHi": -13.6,
+   "rv": 2.8,
+   "rsi": 69.0,
+   "sig": null
+  },
   {
    "t": "ORCP",
    "m": "UK small",
@@ -77,18 +101,6 @@
    ]
   },
   {
-   "t": "ETON",
-   "m": "US",
-   "n": "Eton Pharmaceuticals",
-   "pxs": "$61.54",
-   "d1": -14.7,
-   "d5": -5.5,
-   "fromHi": -15.3,
-   "rv": 3.4,
-   "rsi": 49.0,
-   "sig": null
-  },
-  {
    "t": "UNFI",
    "m": "US",
    "n": "United Natural Foods Inc",
@@ -99,6 +111,18 @@
    "rv": 2.5,
    "rsi": 65.0,
    "sig": "Testing"
+  },
+  {
+   "t": "WLY",
+   "m": "US",
+   "n": "John Wiley & Sons",
+   "pxs": "$53.32",
+   "d1": 13.3,
+   "d5": 14.2,
+   "fromHi": -7.2,
+   "rv": 2.5,
+   "rsi": 68.0,
+   "sig": null
   },
   {
    "t": "MPL",
@@ -153,6 +177,18 @@
    "sig": null
   },
   {
+   "t": "APP",
+   "m": "US Large",
+   "n": "AppLovin",
+   "pxs": "$433.38",
+   "d1": 11.4,
+   "d5": 1.3,
+   "fromHi": -41.3,
+   "rv": 2.1,
+   "rsi": 64.0,
+   "sig": null
+  },
+  {
    "t": "TERA",
    "m": "UK small",
    "n": "Neoterra Group",
@@ -189,6 +225,18 @@
      "u": "https://www.investegate.co.uk/announcement/rns/jadestone-energy--jse/iss-supports-jadestone-board-on-prima-resolutions/9913266"
     }
    ]
+  },
+  {
+   "t": "ATEN",
+   "m": "US",
+   "n": "A10 Networks, Inc.",
+   "pxs": "$40.22",
+   "d1": 9.7,
+   "d5": 18.1,
+   "fromHi": 4.5,
+   "rv": 2.5,
+   "rsi": 80.0,
+   "sig": "Breaking out"
   },
   {
    "t": "FTNT",
@@ -283,6 +331,18 @@
    "sig": null
   },
   {
+   "t": "DDOG",
+   "m": "US Large",
+   "n": "Datadog",
+   "pxs": "$188.88",
+   "d1": 8.2,
+   "d5": 2.2,
+   "fromHi": -37.2,
+   "rv": 1.7,
+   "rsi": 49.0,
+   "sig": null
+  },
+  {
    "t": "IGP",
    "m": "UK small",
    "n": "Intercede Group",
@@ -313,90 +373,6 @@
    "rv": 5.7,
    "rsi": 21.0,
    "sig": "Oversold"
-  },
-  {
-   "t": "CAPD",
-   "m": "UK small",
-   "n": "Capital Limited Di",
-   "pxs": "94.8p",
-   "d1": -6.1,
-   "d5": -5.0,
-   "fromHi": -40.4,
-   "rv": 3.0,
-   "rsi": 34.0,
-   "sig": null,
-   "news": [
-    {
-     "h": "Statement Regarding Security Incident at Reko Diq",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/capital-limited-di---capd/statement-regarding-security-incident-at-reko-diq/9910903"
-    }
-   ]
-  },
-  {
-   "t": "WSBN",
-   "m": "UK small",
-   "n": "Wishbone Gold Di",
-   "pxs": "15.75p",
-   "d1": -6.0,
-   "d5": -25.0,
-   "fromHi": -87.4,
-   "rv": 2.1,
-   "rsi": 57.0,
-   "sig": null
-  },
-  {
-   "t": "JEMA",
-   "m": "UK small",
-   "n": "Jpmorgan Emerging Europe Middle East Africa Securities",
-   "pxs": "238p",
-   "d1": 5.8,
-   "d5": -4.4,
-   "fromHi": -17.4,
-   "rv": 3.4,
-   "rsi": 47.0,
-   "sig": null
-  },
-  {
-   "t": "AVCT",
-   "m": "UK small",
-   "n": "Avacta Group",
-   "pxs": "52.8p",
-   "d1": -5.7,
-   "d5": -7.4,
-   "fromHi": -42.6,
-   "rv": 1.5,
-   "rsi": 40.0,
-   "sig": null,
-   "news": [
-    {
-     "h": "Unveils pre|CISION® Plus Technology With GlyCycle®",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/avacta-group--avct/unveils-pre-cision-plus-technology-with-glycycle-/9913214"
-    }
-   ]
-  },
-  {
-   "t": "ACRM",
-   "m": "UK small",
-   "n": "Acuity Rm Group",
-   "pxs": "1.35p",
-   "d1": -5.3,
-   "d5": -10.0,
-   "fromHi": -25.8,
-   "rv": 2.0,
-   "rsi": 34.0,
-   "sig": "Oversold",
-   "news": [
-    {
-     "h": "Launch of Veralus",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/prn/acuity-rm-group--acrm/launch-of-veralus/9913290"
-    }
-   ]
   }
  ],
  "breakouts": [
@@ -430,6 +406,18 @@
    "fromHi": 0.2,
    "rv": 3.5,
    "rsi": 64.0,
+   "sig": "Breaking out"
+  },
+  {
+   "t": "ATEN",
+   "m": "US",
+   "n": "A10 Networks, Inc.",
+   "pxs": "$40.22",
+   "d1": 9.7,
+   "d5": 18.1,
+   "fromHi": 4.5,
+   "rv": 2.5,
+   "rsi": 80.0,
    "sig": "Breaking out"
   },
   {
@@ -527,18 +515,6 @@
    "sig": "Testing"
   },
   {
-   "t": "XHR",
-   "m": "US",
-   "n": "Xenia Hotels & Resorts, Inc.",
-   "pxs": "$22.59",
-   "d1": 0.7,
-   "d5": 3.7,
-   "fromHi": -0.1,
-   "rv": 0.7,
-   "rsi": 69.0,
-   "sig": "Testing"
-  },
-  {
    "t": "PTC",
    "m": "US Large",
    "n": "PTC Inc.",
@@ -607,39 +583,51 @@
    "sig": "Testing"
   },
   {
-   "t": "CON",
-   "m": "US",
-   "n": "Concentra Group Holdings Parent, Inc.",
-   "pxs": "$44.54",
+   "t": "CCEP",
+   "m": "US Large",
+   "n": "Coca-Cola Europacific Partners",
+   "pxs": "$122.39",
    "d1": 0.1,
-   "d5": 3.5,
+   "d5": 5.6,
    "fromHi": -0.2,
    "rv": 1.1,
-   "rsi": 64.0,
+   "rsi": 67.0,
    "sig": "Testing"
   },
   {
-   "t": "NATL",
-   "m": "US",
-   "n": "NCR Atleos",
-   "pxs": "$50.02",
-   "d1": 0.3,
-   "d5": 1.1,
+   "t": "EZJ",
+   "m": "FTSE",
+   "n": "EasyJet",
+   "pxs": "695p",
+   "d1": 0.1,
+   "d5": 0.8,
    "fromHi": -0.2,
-   "rv": 0.8,
-   "rsi": 71.0,
+   "rv": 0.2,
+   "rsi": 69.0,
+   "sig": "Testing"
+  },
+  {
+   "t": "KYGA",
+   "m": "UK small",
+   "n": "Kerry Group A Shares Cdi",
+   "pxs": "110p",
+   "d1": 0.9,
+   "d5": 3.8,
+   "fromHi": -0.2,
+   "rv": 1.8,
+   "rsi": 69.0,
    "sig": "Testing"
   },
   {
    "t": "OGN",
    "m": "US",
    "n": "Organon & Co.",
-   "pxs": "$13.94",
-   "d1": 0.0,
+   "pxs": "$13.93",
+   "d1": -0.1,
    "d5": 0.1,
-   "fromHi": -0.2,
-   "rv": 1.1,
-   "rsi": 63.0,
+   "fromHi": -0.3,
+   "rv": 1.0,
+   "rsi": 60.0,
    "sig": "Testing"
   }
  ],
@@ -693,6 +681,18 @@
    "sig": "Oversold"
   },
   {
+   "t": "MARA",
+   "m": "US",
+   "n": "MARA Holdings, Inc.",
+   "pxs": "$4.74",
+   "d1": -0.2,
+   "d5": -23.2,
+   "fromHi": -71.2,
+   "rv": 0.9,
+   "rsi": 34.0,
+   "sig": "Oversold"
+  },
+  {
    "t": "AMG",
    "m": "UK small",
    "n": "Atlas Metals Group Plc",
@@ -740,6 +740,18 @@
    "sig": "Oversold"
   },
   {
+   "t": "SATL",
+   "m": "US",
+   "n": "Satellogic",
+   "pxs": "$2.28",
+   "d1": -0.7,
+   "d5": -18.6,
+   "fromHi": -81.0,
+   "rv": 0.7,
+   "rsi": 32.0,
+   "sig": "Oversold"
+  },
+  {
    "t": "JSG",
    "m": "FTSE",
    "n": "Johnson Service Group",
@@ -749,18 +761,6 @@
    "fromHi": -28.5,
    "rv": 1.8,
    "rsi": 24.0,
-   "sig": "Oversold"
-  },
-  {
-   "t": "SATL",
-   "m": "US",
-   "n": "Satellogic",
-   "pxs": "$2.30",
-   "d1": -5.4,
-   "d5": -17.1,
-   "fromHi": -80.9,
-   "rv": 0.6,
-   "rsi": 32.0,
    "sig": "Oversold"
   },
   {
@@ -830,26 +830,6 @@
       "delay"
      ],
      "u": "https://www.investegate.co.uk/announcement/rns/microsalt--salt/trading-update-and-commercial-outlook/9910891"
-    }
-   ]
-  },
-  {
-   "t": "BOWL",
-   "m": "FTSE",
-   "n": "Hollywood Bowl Group",
-   "pxs": "252p",
-   "d1": -0.8,
-   "d5": -14.0,
-   "fromHi": -19.4,
-   "rv": 1.5,
-   "rsi": 27.0,
-   "sig": "Oversold",
-   "news": [
-    {
-     "h": "Director/PDMR Shareholding",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/hollywood-bowl-group--bowl/director-pdmr-shareholding/9912742"
     }
    ]
   }
@@ -1060,39 +1040,15 @@
    "sig": null
   },
   {
-   "t": "BV",
+   "t": "COGT",
    "m": "US",
-   "n": "BrightView",
-   "pxs": "$9.95",
-   "d1": -3.0,
-   "d5": 11.7,
-   "fromHi": -33.7,
-   "rv": 3.2,
-   "rsi": 52.0,
-   "sig": null
-  },
-  {
-   "t": "BW",
-   "m": "US",
-   "n": "Babcock & Wilcox",
-   "pxs": "$4.05",
-   "d1": -9.6,
-   "d5": -6.7,
-   "fromHi": -81.6,
-   "rv": 0.7,
-   "rsi": 45.0,
-   "sig": null
-  },
-  {
-   "t": "ETON",
-   "m": "US",
-   "n": "Eton Pharmaceuticals",
-   "pxs": "$61.54",
-   "d1": -14.7,
-   "d5": -5.5,
-   "fromHi": -15.3,
-   "rv": 3.4,
-   "rsi": 49.0,
+   "n": "Cogent Biosciences",
+   "pxs": "$26.20",
+   "d1": -31.9,
+   "d5": -32.4,
+   "fromHi": -39.6,
+   "rv": 8.7,
+   "rsi": 36.0,
    "sig": null
   },
   {
@@ -1111,48 +1067,24 @@
    "t": "FROG",
    "m": "US",
    "n": "JFrog",
-   "pxs": "$111.31",
-   "d1": -7.3,
-   "d5": -4.8,
-   "fromHi": -9.3,
+   "pxs": "$119.79",
+   "d1": 7.6,
+   "d5": 5.9,
+   "fromHi": -2.3,
    "rv": 1.1,
-   "rsi": 53.0,
-   "sig": null
-  },
-  {
-   "t": "JBI",
-   "m": "US",
-   "n": "Janus International",
-   "pxs": "$3.68",
-   "d1": -6.6,
-   "d5": -5.6,
-   "fromHi": -50.8,
-   "rv": 0.7,
-   "rsi": 44.0,
-   "sig": null
+   "rsi": 59.0,
+   "sig": "Testing"
   },
   {
    "t": "MLYS",
    "m": "US",
    "n": "Mineralys Therapeutics",
-   "pxs": "$14.27",
-   "d1": -3.2,
-   "d5": -10.0,
-   "fromHi": -63.6,
-   "rv": 0.6,
-   "rsi": 37.0,
-   "sig": null
-  },
-  {
-   "t": "PONY",
-   "m": "US",
-   "n": "Pony AI",
-   "pxs": "$2.99",
-   "d1": -4.2,
-   "d5": -11.0,
-   "fromHi": -83.1,
-   "rv": 0.7,
-   "rsi": 23.0,
+   "pxs": "$13.55",
+   "d1": -5.0,
+   "d5": -10.6,
+   "fromHi": -65.4,
+   "rv": 1.1,
+   "rsi": 34.0,
    "sig": null
   },
   {
@@ -1168,75 +1100,51 @@
    "sig": null
   },
   {
-   "t": "SATL",
+   "t": "RSKD",
    "m": "US",
-   "n": "Satellogic",
-   "pxs": "$2.30",
-   "d1": -5.4,
-   "d5": -17.1,
-   "fromHi": -80.9,
-   "rv": 0.6,
-   "rsi": 32.0,
-   "sig": "Oversold"
+   "n": "Riskified",
+   "pxs": "$10.96",
+   "d1": 5.3,
+   "d5": 5.2,
+   "fromHi": -1.5,
+   "rv": 1.2,
+   "rsi": 66.0,
+   "sig": "Testing"
   },
   {
    "t": "SENS",
    "m": "US",
    "n": "Senseonics",
-   "pxs": "$9.50",
-   "d1": 7.3,
-   "d5": 8.0,
-   "fromHi": -32.0,
-   "rv": 0.7,
-   "rsi": 54.0,
+   "pxs": "$12.08",
+   "d1": 27.2,
+   "d5": 34.5,
+   "fromHi": -13.6,
+   "rv": 2.8,
+   "rsi": 69.0,
    "sig": null
   },
   {
    "t": "SEZL",
    "m": "US",
    "n": "Sezzle",
-   "pxs": "$159.27",
-   "d1": 5.6,
-   "d5": 8.0,
-   "fromHi": -18.6,
-   "rv": 0.8,
-   "rsi": 60.0,
+   "pxs": "$149.31",
+   "d1": -6.3,
+   "d5": -0.4,
+   "fromHi": -23.7,
+   "rv": 1.4,
+   "rsi": 52.0,
    "sig": null
   },
   {
-   "t": "TLS",
-   "m": "US",
-   "n": "Telos",
-   "pxs": "$9.43",
-   "d1": -5.7,
-   "d5": 7.6,
-   "fromHi": -6.7,
-   "rv": 1.2,
-   "rsi": 71.0,
-   "sig": null
-  },
-  {
-   "t": "CRWV",
+   "t": "APP",
    "m": "US Large",
-   "n": "CoreWeave",
-   "pxs": "$45.23",
-   "d1": -5.7,
-   "d5": -5.7,
-   "fromHi": -67.3,
-   "rv": 1.0,
-   "rsi": 43.0,
-   "sig": null
-  },
-  {
-   "t": "GFL",
-   "m": "US Large",
-   "n": "GFL Environmental",
-   "pxs": "$41.56",
-   "d1": -3.3,
-   "d5": -2.4,
-   "fromHi": -10.8,
-   "rv": 0.7,
-   "rsi": 42.0,
+   "n": "AppLovin",
+   "pxs": "$433.38",
+   "d1": 11.4,
+   "d5": 1.3,
+   "fromHi": -41.3,
+   "rv": 2.1,
+   "rsi": 64.0,
    "sig": null
   }
  ],
