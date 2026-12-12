@@ -1,10 +1,8 @@
 {
- "generated": "2026-12-12 00:46 UTC",
+ "generated": "2026-12-12 08:29 UTC",
  "note": "Shortlist from the free auto-scan. Prices from Yahoo (delayed, end of day for the last bar). Verify before use.",
  "takeovers": {
-  "added": [
-   "Elixirr International plc"
-  ],
+  "added": [],
   "removed": [],
   "new_offeror": []
  },
@@ -337,7 +335,7 @@
    "d1": 8.7,
    "d5": 10.6,
    "fromHi": -29.1,
-   "rv": 2.1,
+   "rv": 2.2,
    "rsi": 57.0,
    "sig": null
   },
@@ -387,24 +385,12 @@
    "d1": 2.0,
    "d5": 2.5,
    "fromHi": 0.3,
-   "rv": 2.3,
+   "rv": 2.5,
    "rsi": 73.0,
    "sig": "Breaking out"
   }
  ],
  "testing": [
-  {
-   "t": "OGN",
-   "m": "US",
-   "n": "Organon & Co.",
-   "pxs": "$13.94",
-   "d1": 0.3,
-   "d5": 0.1,
-   "fromHi": -0.2,
-   "rv": 0.9,
-   "rsi": 60.0,
-   "sig": "Testing"
-  },
   {
    "t": "AMS",
    "m": "AIM",
@@ -554,6 +540,18 @@
    "rv": 1.1,
    "rsi": 65.0,
    "sig": "Testing"
+  },
+  {
+   "t": "FSV",
+   "m": "FTSE",
+   "n": "Fidelity Special Values",
+   "pxs": "478p",
+   "d1": -0.6,
+   "d5": 0.2,
+   "fromHi": -0.9,
+   "rv": 0.7,
+   "rsi": 55.0,
+   "sig": "Testing"
   }
  ],
  "oversold": [
@@ -662,7 +660,7 @@
    "m": "US",
    "n": "Arbor Realty Trust",
    "pxs": "$0.74",
-   "d1": 2.7,
+   "d1": 2.8,
    "d5": -19.6,
    "fromHi": -91.9,
    "rv": 1.2,
@@ -1009,7 +1007,7 @@
    "d1": -3.6,
    "d5": 9.7,
    "fromHi": -57.5,
-   "rv": 4.2,
+   "rv": 4.3,
    "rsi": 49.0,
    "sig": null
   },
@@ -1057,7 +1055,7 @@
    "d1": 8.7,
    "d5": 10.6,
    "fromHi": -29.1,
-   "rv": 2.1,
+   "rv": 2.2,
    "rsi": 57.0,
    "sig": null
   },
@@ -1126,26 +1124,6 @@
    "neg": [],
    "bid": false,
    "u": "https://www.investegate.co.uk/announcement/rns/petards-group--peg/contract-win-/9920469"
-  },
-  {
-   "t": "JHD",
-   "h": "Share Buyback",
-   "pos": [
-    "buyback"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/james-halstead--jhd/share-buyback/9920064"
-  },
-  {
-   "t": "FDBK",
-   "h": "Capital Access Window and Proposed Fundraise",
-   "pos": [],
-   "neg": [
-    "fundrais"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/feedback--fdbk/capital-access-window-and-proposed-fundraise-/9919784"
   }
  ]
 }
