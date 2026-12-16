@@ -1,9 +1,12 @@
 {
- "generated": "2026-12-16 03:06 UTC",
+ "generated": "2026-12-16 07:48 UTC",
  "note": "Shortlist from the free auto-scan. Prices from Yahoo (delayed, end of day for the last bar). Verify before use.",
  "takeovers": {
   "added": [],
-  "removed": [],
+  "removed": [
+   "Ashtead Technology Holdings plc",
+   "CAB Payments Holdings plc"
+  ],
   "new_offeror": []
  },
  "movers": [
@@ -326,6 +329,12 @@
    "sig": null,
    "news": [
     {
+     "h": "Multiple km-long East CLP Gold-in-Soil Anomalies",
+     "pos": [],
+     "neg": [],
+     "u": "https://www.investegate.co.uk/announcement/rns/oriole-resources--orr/multiple-km-long-east-clp-gold-in-soil-anomalies/9927861"
+    },
+    {
      "h": "Thani Stratex Djibouti Limited Update",
      "pos": [],
      "neg": [],
@@ -359,6 +368,12 @@
    "rsi": 77.0,
    "sig": "Breaking out",
    "news": [
+    {
+     "h": "Frasers Group",
+     "pos": [],
+     "neg": [],
+     "u": "https://www.investegate.co.uk/announcement/rns/frasers-group--fras/director-pdmr-shareholding/9927915"
+    },
     {
      "h": "Director/PDMR Shareholding",
      "pos": [],
@@ -617,7 +632,15 @@
    "fromHi": -92.2,
    "rv": 1.1,
    "rsi": 33.0,
-   "sig": "Oversold"
+   "sig": "Oversold",
+   "news": [
+    {
+     "h": "Commercial launch of Invention Evaluator platform",
+     "pos": [],
+     "neg": [],
+     "u": "https://www.investegate.co.uk/announcement/rns/genip--gnip/commercial-launch-of-invention-evaluator-platform/9927932"
+    }
+   ]
   },
   {
    "t": "GSF",
@@ -851,7 +874,15 @@
    "fromHi": -60.9,
    "rv": 0.1,
    "rsi": 43.0,
-   "sig": null
+   "sig": null,
+   "news": [
+    {
+     "h": "HY-5 cracker reactor improves energy efficiency",
+     "pos": [],
+     "neg": [],
+     "u": "https://www.investegate.co.uk/announcement/rns/h-power-plc--hpow/hy-5-cracker-reactor-improves-energy-efficiency/9927925"
+    }
+   ]
   },
   {
    "t": "LIT",
@@ -1132,6 +1163,86 @@
  ],
  "rnsKeywordHits": [
   {
+   "t": "KGF",
+   "h": "Third Tranche of Share Repurchase Programme",
+   "pos": [
+    "share repurchase"
+   ],
+   "neg": [],
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/rns/kingfisher--kgf/third-tranche-of-share-repurchase-programme-/9928041"
+  },
+  {
+   "t": "CGL",
+   "h": "Results of Secondary Placing",
+   "pos": [],
+   "neg": [
+    "placing"
+   ],
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/rns/castelnau-group-limited--cgl/results-of-secondary-placing/9927931"
+  },
+  {
+   "t": "MPE",
+   "h": "Share buyback programme",
+   "pos": [
+    "buyback"
+   ],
+   "neg": [],
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/rns/m-p-evans-group--mpe/share-buyback-programme/9927930"
+  },
+  {
+   "t": "HUW",
+   "h": "Update on Share Buyback Programme",
+   "pos": [
+    "buyback"
+   ],
+   "neg": [],
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/rns/helios-underwriting--huw/update-on-share-buyback-programme/9927924"
+  },
+  {
+   "t": "KYGA",
+   "h": "Kerry announces new €300m share buyback programme",
+   "pos": [
+    "buyback"
+   ],
+   "neg": [],
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/rns/kerry-group-a-shares-cdi---kyga/kerry-announces-new-300m-share-buyback-programme-/9927922"
+  },
+  {
+   "t": "TIME",
+   "h": "Cancellation of Admission to Trading of Shares",
+   "pos": [],
+   "neg": [
+    "cancellation of admission"
+   ],
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/rns/time-finance--time/cancellation-of-admission-to-trading-of-shares/9927920"
+  },
+  {
+   "t": "0FIN",
+   "h": "Orkla ASA: Status share buyback programme",
+   "pos": [
+    "buyback"
+   ],
+   "neg": [],
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/mfn/orkla-asa--0fin/orkla-asa-status-share-buyback-programme/9927845"
+  },
+  {
+   "t": "CVSG",
+   "h": "Completion of share buyback programme",
+   "pos": [
+    "buyback"
+   ],
+   "neg": [],
+   "bid": false,
+   "u": "https://www.investegate.co.uk/announcement/rns/cvs-group--cvsg/completion-of-share-buyback-programme-/9927800"
+  },
+  {
    "t": "CGL",
    "h": "Proposed Secondary Placing",
    "pos": [],
@@ -1300,133 +1411,6 @@
    "neg": [],
    "bid": false,
    "u": "https://www.investegate.co.uk/announcement/gnw/endeavour-mining--edv/endeavour-announces-high-grade-1-3-moz-maiden-/9925159"
-  },
-  {
-   "t": "0AAU",
-   "h": "Surgical Science announces impairment of appr...",
-   "pos": [],
-   "neg": [
-    "impairment"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/mfn/surgical-science-sweden-ab--0aau/surgical-science-announces-impairment-of-appr-/9924945"
-  },
-  {
-   "t": "0NX3",
-   "h": "ASM share buyback update December 7 – 11, 202...",
-   "pos": [
-    "buyback"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/gnw/asm-international-nv--0nx3/asm-share-buyback-update-december-7-11-202-/9924892"
-  },
-  {
-   "t": "DCC",
-   "h": "Irish Takeover Panel DCC ENERGY PLC",
-   "pos": [],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/irish-takeover-panel-dcc-energy-plc/9924757"
-  },
-  {
-   "t": "0Q4U",
-   "h": "Transactions under Novonesis’ share buyback p...",
-   "pos": [
-    "buyback"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/gnw/novozymes-a-s--0q4u/transactions-under-novonesis-share-buyback-p-/9924438"
-  },
-  {
-   "t": "PTSB",
-   "h": "Possible Offer for PTSB – Update",
-   "pos": [
-    "possible offer"
-   ],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/permanent-tsb-group-holdings-cdi---ptsb/possible-offer-for-ptsb-update/9924246"
-  },
-  {
-   "t": "0QIU",
-   "h": "Novo Nordisk A/S - share repurchase programme",
-   "pos": [
-    "share repurchase"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/gnw/novo-nordisk-a-s-class-b--0qiu/novo-nordisk-a-s-share-repurchase-programme/9924113"
-  },
-  {
-   "t": "EEE",
-   "h": "ASX Offer Closed Early – Fully Subscribed",
-   "pos": [],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/empire-metals-limited-npv-di---eee/asx-offer-closed-early-fully-subscribed/9924039"
-  },
-  {
-   "t": "0MGE",
-   "h": "AL Sydbank A/S share buyback programme: trans...",
-   "pos": [
-    "buyback"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/gnw/sydbank-a-s-sydbank-ord-shs--0mge/al-sydbank-a-s-share-buyback-programme-trans-/9924010"
-  },
-  {
-   "t": "BVA",
-   "h": "Periodic Report on the Buyback Program 14/12/2026",
-   "pos": [
-    "buyback"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/banco-bilbao-vizcaya-argentaria-sa--bva/periodic-report-on-the-buyback-program-14-12-2026/9923924"
-  },
-  {
-   "t": "0MGD",
-   "h": "Share repurchase programme: Transactions of w...",
-   "pos": [
-    "share repurchase"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/gnw/jyske-bank-a-s--0mgd/share-repurchase-programme-transactions-of-w-/9923422"
-  },
-  {
-   "t": "RKT",
-   "h": "Completion of first tranche of share buyback",
-   "pos": [
-    "buyback"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/reckitt-benckiser-group--rkt/completion-of-first-tranche-of-share-buyback/9922913"
-  },
-  {
-   "t": "JAN",
-   "h": "High-Grade Gold Drill Results at Molly 1 and Vivi",
-   "pos": [
-    "high grade",
-    "high-grade"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/jangada-mines--jan/high-grade-gold-drill-results-at-molly-1-and-vivi/9922638"
-  },
-  {
-   "t": "CHRT",
-   "h": "MASS Awarded £17.4M Software Contract",
-   "pos": [
-    "awarded"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/cohort--chrt/mass-awarded-17-4m-software-contract/9922536"
   }
  ]
 }
