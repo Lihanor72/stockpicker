@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 18:17 UTC",
+ "generated": "2026-12-16 23:15 UTC",
  "note": "Shortlist from the free auto-scan. Prices from Yahoo (delayed, end of day for the last bar). Verify before use.",
  "takeovers": {
   "added": [],
@@ -50,6 +50,30 @@
    ]
   },
   {
+   "t": "CCOI",
+   "m": "US",
+   "n": "Cogent Communications Holdings, Inc.",
+   "pxs": "$3.36",
+   "d1": 36.4,
+   "d5": 13.7,
+   "fromHi": -88.3,
+   "rv": 1.5,
+   "rsi": 46.0,
+   "sig": null
+  },
+  {
+   "t": "ALKS",
+   "m": "US",
+   "n": "Alkermes plc",
+   "pxs": "$67.91",
+   "d1": 27.2,
+   "d5": 30.1,
+   "fromHi": 22.0,
+   "rv": 6.5,
+   "rsi": 83.0,
+   "sig": "Breaking out"
+  },
+  {
    "t": "BANK",
    "m": "UK small",
    "n": "Fiinu",
@@ -70,39 +94,39 @@
    ]
   },
   {
-   "t": "ALKS",
-   "m": "US",
-   "n": "Alkermes plc",
-   "pxs": "$66.33",
-   "d1": 24.2,
-   "d5": 27.1,
-   "fromHi": 19.1,
-   "rv": 3.3,
-   "rsi": 82.0,
-   "sig": "Breaking out"
+   "t": "JBL",
+   "m": "US Large",
+   "n": "Jabil",
+   "pxs": "$287.42",
+   "d1": 21.0,
+   "d5": 19.7,
+   "fromHi": -33.0,
+   "rv": 3.8,
+   "rsi": 65.0,
+   "sig": null
   },
   {
    "t": "WOR",
    "m": "US",
    "n": "Worthington Enterprises",
-   "pxs": "$62.97",
-   "d1": 16.0,
-   "d5": 8.0,
-   "fromHi": -6.8,
-   "rv": 2.8,
-   "rsi": 61.0,
+   "pxs": "$64.95",
+   "d1": 19.6,
+   "d5": 11.4,
+   "fromHi": -3.8,
+   "rv": 4.9,
+   "rsi": 64.0,
    "sig": null
   },
   {
-   "t": "JBL",
-   "m": "US Large",
-   "n": "Jabil",
-   "pxs": "$271.19",
-   "d1": 14.2,
-   "d5": 12.9,
-   "fromHi": -36.8,
-   "rv": 2.1,
-   "rsi": 60.0,
+   "t": "AESI",
+   "m": "US",
+   "n": "Atlas Energy Solutions, Inc.",
+   "pxs": "$5.52",
+   "d1": 16.0,
+   "d5": -5.2,
+   "fromHi": -72.6,
+   "rv": 1.5,
+   "rsi": 45.0,
    "sig": null
   },
   {
@@ -209,7 +233,7 @@
    "d1": -11.7,
    "d5": -11.7,
    "fromHi": -36.9,
-   "rv": 5.9,
+   "rv": 6.0,
    "rsi": 25.0,
    "sig": "Oversold",
    "news": [
@@ -256,6 +280,18 @@
    "rv": 4.6,
    "rsi": 18.0,
    "sig": "Oversold"
+  },
+  {
+   "t": "DFH",
+   "m": "US",
+   "n": "Dream Finders Homes, Inc.",
+   "pxs": "$6.47",
+   "d1": -9.3,
+   "d5": -36.0,
+   "fromHi": -70.0,
+   "rv": 1.5,
+   "rsi": 27.0,
+   "sig": null
   },
   {
    "t": "STEM",
@@ -402,50 +438,6 @@
    "rv": 3.5,
    "rsi": 21.0,
    "sig": "Oversold"
-  },
-  {
-   "t": "KMK",
-   "m": "UK small",
-   "n": "Kromek Group",
-   "pxs": "6.45p",
-   "d1": -6.5,
-   "d5": 11.2,
-   "fromHi": -50.4,
-   "rv": 2.4,
-   "rsi": 64.0,
-   "sig": null,
-   "news": [
-    {
-     "h": "New £3m Biological Threat-Detection Contract",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/kromek-group--kmk/new-3m-biological-threat-detection-contract/9925206"
-    }
-   ]
-  },
-  {
-   "t": "SDI",
-   "m": "UK small",
-   "n": "Sdi Group",
-   "pxs": "73p",
-   "d1": -6.4,
-   "d5": -10.4,
-   "fromHi": -27.0,
-   "rv": 4.5,
-   "rsi": 23.0,
-   "sig": "Oversold"
-  },
-  {
-   "t": "TRU",
-   "m": "AIM",
-   "n": "TruFin",
-   "pxs": "101p",
-   "d1": 6.3,
-   "d5": 20.2,
-   "fromHi": -31.3,
-   "rv": 1.5,
-   "rsi": 71.0,
-   "sig": null
   }
  ],
  "breakouts": [
@@ -453,12 +445,12 @@
    "t": "ALKS",
    "m": "US",
    "n": "Alkermes plc",
-   "pxs": "$66.33",
-   "d1": 24.2,
-   "d5": 27.1,
-   "fromHi": 19.1,
-   "rv": 3.3,
-   "rsi": 82.0,
+   "pxs": "$67.91",
+   "d1": 27.2,
+   "d5": 30.1,
+   "fromHi": 22.0,
+   "rv": 6.5,
+   "rsi": 83.0,
    "sig": "Breaking out"
   },
   {
@@ -469,24 +461,12 @@
    "d1": 4.3,
    "d5": 10.3,
    "fromHi": 1.4,
-   "rv": 1.9,
+   "rv": 2.0,
    "rsi": 70.0,
    "sig": "Breaking out"
   }
  ],
  "testing": [
-  {
-   "t": "PTC",
-   "m": "US Large",
-   "n": "PTC Inc.",
-   "pxs": "$196.77",
-   "d1": 0.2,
-   "d5": -0.0,
-   "fromHi": -0.2,
-   "rv": 0.2,
-   "rsi": 64.0,
-   "sig": "Testing"
-  },
   {
    "t": "AMS",
    "m": "AIM",
@@ -509,6 +489,30 @@
    "fromHi": -0.2,
    "rv": 0.0,
    "rsi": 73.0,
+   "sig": "Testing"
+  },
+  {
+   "t": "PTC",
+   "m": "US Large",
+   "n": "PTC Inc.",
+   "pxs": "$196.49",
+   "d1": 0.1,
+   "d5": -0.2,
+   "fromHi": -0.3,
+   "rv": 0.5,
+   "rsi": 63.0,
+   "sig": "Testing"
+  },
+  {
+   "t": "PAYO",
+   "m": "US",
+   "n": "Payoneer Global Inc.",
+   "pxs": "$7.22",
+   "d1": 0.4,
+   "d5": 0.6,
+   "fromHi": -0.6,
+   "rv": 0.8,
+   "rsi": 58.0,
    "sig": "Testing"
   },
   {
@@ -538,27 +542,27 @@
    ]
   },
   {
-   "t": "PAYO",
+   "t": "TLS",
    "m": "US",
-   "n": "Payoneer Global Inc.",
-   "pxs": "$7.21",
-   "d1": 0.3,
-   "d5": 0.4,
-   "fromHi": -0.7,
-   "rv": 0.2,
-   "rsi": 56.0,
+   "n": "Telos",
+   "pxs": "$10.69",
+   "d1": 2.4,
+   "d5": 12.1,
+   "fromHi": -0.6,
+   "rv": 1.1,
+   "rsi": 75.0,
    "sig": "Testing"
   },
   {
    "t": "SAFT",
    "m": "US",
    "n": "Safety Insurance Group, Inc.",
-   "pxs": "$104.00",
-   "d1": 0.1,
+   "pxs": "$103.99",
+   "d1": 0.0,
    "d5": -0.1,
    "fromHi": -0.7,
-   "rv": 0.2,
-   "rsi": 46.0,
+   "rv": 1.6,
+   "rsi": 45.0,
    "sig": "Testing"
   },
   {
@@ -634,18 +638,6 @@
      "u": "https://www.investegate.co.uk/announcement/rns/aberdeen-new-india-investment-trust--anii/portfolio-disclosure/9923889"
     }
    ]
-  },
-  {
-   "t": "CTEC",
-   "m": "FTSE",
-   "n": "Convatec",
-   "pxs": "291p",
-   "d1": -0.1,
-   "d5": -0.8,
-   "fromHi": -1.4,
-   "rv": 1.1,
-   "rsi": 68.0,
-   "sig": "Testing"
   }
  ],
  "oversold": [
@@ -786,18 +778,6 @@
    ]
   },
   {
-   "t": "FUN",
-   "m": "US",
-   "n": "Six Flags",
-   "pxs": "$8.48",
-   "d1": -1.4,
-   "d5": -23.0,
-   "fromHi": -67.7,
-   "rv": 0.3,
-   "rsi": 32.0,
-   "sig": "Oversold"
-  },
-  {
    "t": "GELN",
    "m": "AIM",
    "n": "Gelion",
@@ -818,6 +798,30 @@
    ]
   },
   {
+   "t": "FUN",
+   "m": "US",
+   "n": "Six Flags",
+   "pxs": "$8.52",
+   "d1": -0.9,
+   "d5": -22.6,
+   "fromHi": -67.6,
+   "rv": 0.7,
+   "rsi": 32.0,
+   "sig": "Oversold"
+  },
+  {
+   "t": "COTY",
+   "m": "US",
+   "n": "Coty",
+   "pxs": "$3.39",
+   "d1": -5.8,
+   "d5": -21.9,
+   "fromHi": -26.9,
+   "rv": 1.2,
+   "rsi": 34.0,
+   "sig": "Oversold"
+  },
+  {
    "t": "1947",
    "m": "UK small",
    "n": "1947 Oil Gas Plc",
@@ -830,15 +834,15 @@
    "sig": "Oversold"
   },
   {
-   "t": "ABR",
+   "t": "MARA",
    "m": "US",
-   "n": "Arbor Realty Trust",
-   "pxs": "$0.61",
-   "d1": -1.2,
-   "d5": -20.4,
-   "fromHi": -93.1,
-   "rv": 0.5,
-   "rsi": 18.0,
+   "n": "MARA Holdings, Inc.",
+   "pxs": "$4.35",
+   "d1": 0.9,
+   "d5": -21.2,
+   "fromHi": -73.5,
+   "rv": 0.9,
+   "rsi": 35.0,
    "sig": "Oversold"
   },
   {
@@ -868,27 +872,15 @@
    ]
   },
   {
-   "t": "MBO",
-   "m": "UK small",
-   "n": "Mobilityone Ltd",
-   "pxs": "4.25p",
-   "d1": -19.0,
-   "d5": -19.0,
-   "fromHi": -78.6,
-   "rv": 0.3,
-   "rsi": 29.0,
-   "sig": "Oversold"
-  },
-  {
-   "t": "WGO",
+   "t": "MBC",
    "m": "US",
-   "n": "Winnebago Industries, Inc.",
-   "pxs": "$23.59",
-   "d1": 0.1,
-   "d5": -18.4,
-   "fromHi": -53.0,
-   "rv": 0.3,
-   "rsi": 26.0,
+   "n": "MasterBrand, Inc.",
+   "pxs": "$5.16",
+   "d1": 3.8,
+   "d5": -19.9,
+   "fromHi": -63.0,
+   "rv": 1.4,
+   "rsi": 32.0,
    "sig": "Oversold"
   }
  ],
@@ -901,7 +893,7 @@
    "d1": -3.3,
    "d5": -7.1,
    "fromHi": -48.7,
-   "rv": 0.9,
+   "rv": 1.5,
    "rsi": 27.0,
    "sig": null
   },
@@ -981,7 +973,7 @@
    "d1": 4.3,
    "d5": 10.3,
    "fromHi": 1.4,
-   "rv": 1.9,
+   "rv": 2.0,
    "rsi": 70.0,
    "sig": "Breaking out"
   },
@@ -1149,120 +1141,108 @@
    "t": "AEHR",
    "m": "US",
    "n": "Aehr Test Systems",
-   "pxs": "$46.41",
-   "d1": 7.0,
-   "d5": -0.5,
-   "fromHi": -68.5,
-   "rv": 0.3,
+   "pxs": "$48.63",
+   "d1": 12.2,
+   "d5": 4.3,
+   "fromHi": -67.0,
+   "rv": 0.6,
+   "rsi": 48.0,
+   "sig": null
+  },
+  {
+   "t": "AVT",
+   "m": "US",
+   "n": "Avnet",
+   "pxs": "$75.48",
+   "d1": 5.0,
+   "d5": -1.2,
+   "fromHi": -30.5,
+   "rv": 0.9,
+   "rsi": 45.0,
+   "sig": null
+  },
+  {
+   "t": "FORM",
+   "m": "US",
+   "n": "FormFactor",
+   "pxs": "$77.47",
+   "d1": 5.9,
+   "d5": -0.7,
+   "fromHi": -51.7,
+   "rv": 0.7,
    "rsi": 46.0,
    "sig": null
   },
   {
-   "t": "APPS",
+   "t": "FOSL",
    "m": "US",
-   "n": "Digital Turbine",
-   "pxs": "$7.30",
-   "d1": -3.2,
-   "d5": -1.4,
-   "fromHi": -52.4,
-   "rv": 0.2,
-   "rsi": 47.0,
+   "n": "Fossil Group",
+   "pxs": "$8.61",
+   "d1": -5.1,
+   "d5": -9.2,
+   "fromHi": -18.4,
+   "rv": 1.4,
+   "rsi": 49.0,
    "sig": null
   },
   {
    "t": "PAYS",
    "m": "US",
    "n": "Paysign",
-   "pxs": "$13.79",
+   "pxs": "$13.80",
    "d1": 5.7,
-   "d5": -1.7,
+   "d5": -1.6,
    "fromHi": -14.6,
-   "rv": 0.2,
-   "rsi": 61.0,
-   "sig": null
-  },
-  {
-   "t": "PONY",
-   "m": "US",
-   "n": "Pony AI",
-   "pxs": "$2.67",
-   "d1": -3.4,
-   "d5": -11.4,
-   "fromHi": -84.9,
    "rv": 0.6,
-   "rsi": 25.0,
+   "rsi": 61.0,
    "sig": null
   },
   {
    "t": "SANM",
    "m": "US",
    "n": "Sanmina",
-   "pxs": "$168.80",
-   "d1": 5.1,
-   "d5": 5.9,
-   "fromHi": -41.5,
-   "rv": 0.4,
-   "rsi": 56.0,
-   "sig": null
-  },
-  {
-   "t": "SATL",
-   "m": "US",
-   "n": "Satellogic",
-   "pxs": "$2.04",
-   "d1": -4.0,
-   "d5": -16.0,
-   "fromHi": -83.0,
+   "pxs": "$172.57",
+   "d1": 7.4,
+   "d5": 8.3,
+   "fromHi": -40.2,
    "rv": 0.8,
-   "rsi": 31.0,
-   "sig": "Oversold"
+   "rsi": 58.0,
+   "sig": null
   },
   {
    "t": "AMD",
    "m": "US Large",
    "n": "Advanced Micro Devices",
-   "pxs": "$439.74",
-   "d1": 5.8,
-   "d5": 0.4,
-   "fromHi": -33.2,
-   "rv": 0.5,
-   "rsi": 47.0,
+   "pxs": "$454.45",
+   "d1": 9.3,
+   "d5": 3.8,
+   "fromHi": -31.0,
+   "rv": 0.9,
+   "rsi": 50.0,
    "sig": null
   },
   {
    "t": "CRWV",
    "m": "US Large",
    "n": "CoreWeave",
-   "pxs": "$43.89",
-   "d1": 6.4,
-   "d5": -6.5,
-   "fromHi": -68.3,
-   "rv": 0.6,
-   "rsi": 44.0,
+   "pxs": "$47.16",
+   "d1": 14.4,
+   "d5": 0.5,
+   "fromHi": -65.9,
+   "rv": 1.1,
+   "rsi": 49.0,
    "sig": null
   },
   {
    "t": "RKLB",
    "m": "US Large",
    "n": "Rocket Lab",
-   "pxs": "$50.86",
-   "d1": -10.8,
-   "d5": -12.4,
-   "fromHi": -66.3,
-   "rv": 1.3,
-   "rsi": 43.0,
-   "sig": null
-  },
-  {
-   "t": "TTWO",
-   "m": "US Large",
-   "n": "Take-Two Interactive",
-   "pxs": "$200.97",
-   "d1": -3.2,
-   "d5": -16.4,
-   "fromHi": -24.4,
-   "rv": 0.5,
-   "rsi": 38.0,
+   "pxs": "$53.79",
+   "d1": -5.7,
+   "d5": -7.4,
+   "fromHi": -64.4,
+   "rv": 2.5,
+   "rsi": 47.0,
    "sig": null
   }
  ],
