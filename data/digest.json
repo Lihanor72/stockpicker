@@ -1,10 +1,8 @@
 {
- "generated": "2026-12-24 15:03 UTC",
+ "generated": "2026-12-24 21:38 UTC",
  "note": "Shortlist from the free auto-scan. Prices from Yahoo (delayed, end of day for the last bar). Verify before use.",
  "takeovers": {
-  "added": [
-   "Andrada Mining Limited"
-  ],
+  "added": [],
   "removed": [],
   "new_offeror": []
  },
@@ -28,12 +26,6 @@
       "delay"
      ],
      "u": "https://www.investegate.co.uk/announcement/rns/mobilityone-ltd---mbo/update-in-relation-to-sincere-acres-sdn-bhd/9943328"
-    },
-    {
-     "h": "Update re MobilityOne's digital banking business",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/mobilityone-ltd---mbo/update-re-mobilityone-s-digital-banking-business-/9936351"
     }
    ]
   },
@@ -184,27 +176,39 @@
  ],
  "testing": [
   {
-   "t": "MA",
+   "t": "LYV",
    "m": "US Large",
-   "n": "Mastercard",
-   "pxs": "$681.36",
-   "d1": 1.2,
-   "d5": 5.5,
-   "fromHi": -0.1,
-   "rv": 0.0,
-   "rsi": 64.0,
+   "n": "Live Nation Entertainment",
+   "pxs": "$197.50",
+   "d1": 0.8,
+   "d5": 5.0,
+   "fromHi": -0.0,
+   "rv": 0.2,
+   "rsi": 67.0,
    "sig": "Testing"
   },
   {
-   "t": "PANW",
+   "t": "PTC",
    "m": "US Large",
-   "n": "Palo Alto Networks",
-   "pxs": "$502.90",
-   "d1": 1.3,
-   "d5": 7.9,
+   "n": "PTC Inc.",
+   "pxs": "$196.94",
+   "d1": 0.3,
+   "d5": 0.1,
    "fromHi": -0.1,
-   "rv": 0.1,
-   "rsi": 73.0,
+   "rv": 0.2,
+   "rsi": 62.0,
+   "sig": "Testing"
+  },
+  {
+   "t": "TRGP",
+   "m": "US Large",
+   "n": "Targa Resources",
+   "pxs": "$316.52",
+   "d1": 1.7,
+   "d5": 5.9,
+   "fromHi": -0.1,
+   "rv": 0.4,
+   "rsi": 62.0,
    "sig": "Testing"
   },
   {
@@ -217,66 +221,6 @@
    "fromHi": -0.1,
    "rv": 0.1,
    "rsi": 71.0,
-   "sig": "Testing"
-  },
-  {
-   "t": "ADT",
-   "m": "US",
-   "n": "ADT Inc.",
-   "pxs": "$9.98",
-   "d1": -0.1,
-   "d5": 0.2,
-   "fromHi": -0.2,
-   "rv": 0.0,
-   "rsi": 77.0,
-   "sig": "Testing"
-  },
-  {
-   "t": "MSGK",
-   "m": "US",
-   "n": "MSG Knickerbockers Corp.",
-   "pxs": "$336.99",
-   "d1": 0.1,
-   "d5": 4.2,
-   "fromHi": -0.2,
-   "rv": 0.1,
-   "rsi": 64.0,
-   "sig": "Testing"
-  },
-  {
-   "t": "WOR",
-   "m": "US",
-   "n": "Worthington Enterprises",
-   "pxs": "$67.43",
-   "d1": 0.6,
-   "d5": 2.2,
-   "fromHi": -0.2,
-   "rv": 0.0,
-   "rsi": 67.0,
-   "sig": "Testing"
-  },
-  {
-   "t": "AMT",
-   "m": "US Large",
-   "n": "American Tower",
-   "pxs": "$202.10",
-   "d1": 0.5,
-   "d5": 3.0,
-   "fromHi": -0.2,
-   "rv": 0.0,
-   "rsi": 71.0,
-   "sig": "Testing"
-  },
-  {
-   "t": "PTC",
-   "m": "US Large",
-   "n": "PTC Inc.",
-   "pxs": "$196.71",
-   "d1": 0.1,
-   "d5": 0.0,
-   "fromHi": -0.2,
-   "rv": 0.0,
-   "rsi": 61.0,
    "sig": "Testing"
   },
   {
@@ -333,12 +277,88 @@
    "t": "CON",
    "m": "US",
    "n": "Concentra Group Holdings Parent, Inc.",
-   "pxs": "$45.62",
+   "pxs": "$45.61",
    "d1": 0.3,
-   "d5": 5.2,
+   "d5": 5.1,
    "fromHi": -0.3,
-   "rv": 0.0,
+   "rv": 0.2,
    "rsi": 66.0,
+   "sig": "Testing"
+  },
+  {
+   "t": "IDXX",
+   "m": "US Large",
+   "n": "Idexx Laboratories",
+   "pxs": "$732.14",
+   "d1": 1.1,
+   "d5": 3.6,
+   "fromHi": -0.3,
+   "rv": 0.2,
+   "rsi": 65.0,
+   "sig": "Testing"
+  },
+  {
+   "t": "CTY",
+   "m": "FTSE",
+   "n": "City of London Investment Trust",
+   "pxs": "604p",
+   "d1": 0.5,
+   "d5": 3.6,
+   "fromHi": -0.3,
+   "rv": 0.7,
+   "rsi": 58.0,
+   "sig": "Testing",
+   "news": [
+    {
+     "h": "Issue of Equity",
+     "pos": [],
+     "neg": [],
+     "u": "https://www.investegate.co.uk/announcement/rns/city-of-london-inv-trust--cty/issue-of-equity/9942207"
+    },
+    {
+     "h": "Issue of Equity",
+     "pos": [],
+     "neg": [],
+     "u": "https://www.investegate.co.uk/announcement/rns/city-of-london-inv-trust--cty/issue-of-equity/9939762"
+    }
+   ]
+  },
+  {
+   "t": "KIE",
+   "m": "FTSE",
+   "n": "Kier Group",
+   "pxs": "333p",
+   "d1": 0.0,
+   "d5": 3.2,
+   "fromHi": -0.3,
+   "rv": 0.5,
+   "rsi": 63.0,
+   "sig": "Testing",
+   "news": [
+    {
+     "h": "Kier Group",
+     "pos": [],
+     "neg": [],
+     "u": "https://www.investegate.co.uk/announcement/rns/kier-group--kie/director-pdmr-shareholding/9942090"
+    },
+    {
+     "h": "Kier Group",
+     "pos": [],
+     "neg": [],
+     "u": "https://www.investegate.co.uk/announcement/rns/kier-group--kie/director-pdmr-shareholding/9937455"
+    }
+   ]
+  },
+  {
+   "t": "CTEC",
+   "m": "FTSE",
+   "n": "Convatec",
+   "pxs": "296p",
+   "d1": 0.3,
+   "d5": 2.9,
+   "fromHi": -0.3,
+   "rv": 0.1,
+   "rsi": 71.0,
    "sig": "Testing"
   }
  ],
@@ -360,12 +380,6 @@
      "pos": [],
      "neg": [],
      "u": "https://www.investegate.co.uk/announcement/rns/venture-life-group--vlg/pdmr-shareholding/9941926"
-    },
-    {
-     "h": "Replacement: Trading Update and Directorate Change",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/venture-life-group--vlg/replacement-trading-update-and-directorate-change/9936816"
     }
    ]
   },
@@ -408,18 +422,6 @@
    ]
   },
   {
-   "t": "PRGS",
-   "m": "US",
-   "n": "Progress Software Corporation",
-   "pxs": "$30.00",
-   "d1": 0.8,
-   "d5": -19.5,
-   "fromHi": -36.5,
-   "rv": 0.2,
-   "rsi": 29.0,
-   "sig": "Oversold"
-  },
-  {
    "t": "NEO",
    "m": "UK small",
    "n": "Neo Energy Metals",
@@ -429,6 +431,18 @@
    "fromHi": -74.2,
    "rv": 0.7,
    "rsi": 32.0,
+   "sig": "Oversold"
+  },
+  {
+   "t": "PRGS",
+   "m": "US",
+   "n": "Progress Software Corporation",
+   "pxs": "$30.25",
+   "d1": 1.7,
+   "d5": -18.8,
+   "fromHi": -36.0,
+   "rv": 0.9,
+   "rsi": 30.0,
    "sig": "Oversold"
   },
   {
@@ -444,6 +458,18 @@
    "sig": "Oversold"
   },
   {
+   "t": "FMC",
+   "m": "US",
+   "n": "FMC Corporation",
+   "pxs": "$3.39",
+   "d1": 3.0,
+   "d5": -14.8,
+   "fromHi": -81.5,
+   "rv": 0.4,
+   "rsi": 35.0,
+   "sig": "Oversold"
+  },
+  {
    "t": "AEX",
    "m": "UK small",
    "n": "Aminex Cdi",
@@ -453,15 +479,7 @@
    "fromHi": -44.0,
    "rv": 0.5,
    "rsi": 34.0,
-   "sig": "Oversold",
-   "news": [
-    {
-     "h": "Ntorya Operations Update",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/aminex-cdi---aex/ntorya-operations-update/9935073"
-    }
-   ]
+   "sig": "Oversold"
   },
   {
    "t": "AGY",
@@ -488,6 +506,18 @@
      "u": "https://www.investegate.co.uk/announcement/rns/allergy-therapeutics--agy/cancellation-allergy-therapeutics-plc/9937545"
     }
    ]
+  },
+  {
+   "t": "DFH",
+   "m": "US",
+   "n": "Dream Finders Homes, Inc.",
+   "pxs": "$6.43",
+   "d1": 0.8,
+   "d5": -10.6,
+   "fromHi": -70.2,
+   "rv": 0.4,
+   "rsi": 32.0,
+   "sig": "Oversold"
   },
   {
    "t": "STX",
@@ -626,39 +656,51 @@
    "sig": null
   },
   {
-   "t": "APPS",
+   "t": "AEHR",
    "m": "US",
-   "n": "Digital Turbine",
-   "pxs": "$8.40",
-   "d1": 5.1,
-   "d5": 2.6,
-   "fromHi": -45.2,
+   "n": "Aehr Test Systems",
+   "pxs": "$50.70",
+   "d1": -3.7,
+   "d5": -7.8,
+   "fromHi": -65.6,
+   "rv": 0.3,
+   "rsi": 49.0,
+   "sig": null
+  },
+  {
+   "t": "FORM",
+   "m": "US",
+   "n": "FormFactor",
+   "pxs": "$73.40",
+   "d1": -3.1,
+   "d5": -12.9,
+   "fromHi": -54.2,
+   "rv": 0.4,
+   "rsi": 42.0,
+   "sig": null
+  },
+  {
+   "t": "PEPG",
+   "m": "US",
+   "n": "PepGen",
+   "pxs": "$4.88",
+   "d1": 5.2,
+   "d5": -1.4,
+   "fromHi": -37.4,
    "rv": 0.1,
-   "rsi": 57.0,
+   "rsi": 60.0,
    "sig": null
   },
   {
    "t": "QMCO",
    "m": "US",
    "n": "Quantum Corp",
-   "pxs": "$21.62",
-   "d1": 10.5,
-   "d5": 15.5,
-   "fromHi": -39.4,
-   "rv": 0.2,
-   "rsi": 69.0,
-   "sig": null
-  },
-  {
-   "t": "NET",
-   "m": "US Large",
-   "n": "Cloudflare",
-   "pxs": "$398.03",
-   "d1": 0.7,
-   "d5": 8.7,
-   "fromHi": 0.0,
-   "rv": 0.1,
-   "rsi": 64.0,
+   "pxs": "$20.86",
+   "d1": 6.6,
+   "d5": 11.5,
+   "fromHi": -41.5,
+   "rv": 0.6,
+   "rsi": 67.0,
    "sig": null
   }
  ],
@@ -829,156 +871,6 @@
    "neg": [],
    "bid": true,
    "u": "https://www.investegate.co.uk/announcement/rns/ejf-investments-ltd-npv--ejfi/result-of-initial-closing-of-preferred-share-offer/9942098"
-  },
-  {
-   "t": "FDBK",
-   "h": "Proposed Fundraising",
-   "pos": [],
-   "neg": [
-    "fundrais"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/feedback--fdbk/proposed-fundraising/9941963"
-  },
-  {
-   "t": "BNC",
-   "h": "Santander Brasil outstanding shares exchange offer",
-   "pos": [],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/banco-santander-s-a---bnc/santander-brasil-outstanding-shares-exchange-offer/9941921"
-  },
-  {
-   "t": "IMB",
-   "h": "Statement re Possible Offer",
-   "pos": [
-    "possible offer"
-   ],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/statement-re-possible-offer/9941808"
-  },
-  {
-   "t": "BARC",
-   "h": "Irish Takeover Panel DCC ENERGY PLC",
-   "pos": [],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/barclays--barc/irish-takeover-panel-dcc-energy-plc/9941507"
-  },
-  {
-   "t": "BARC",
-   "h": "Irish Takeover Panel IRISH RESIDENTIAL PROP PLC",
-   "pos": [],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/barclays--barc/irish-takeover-panel-irish-residential-prop-plc/9941500"
-  },
-  {
-   "t": "0QIU",
-   "h": "Novo Nordisk A/S - share repurchase programme",
-   "pos": [
-    "share repurchase"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/gnw/novo-nordisk-a-s-class-b--0qiu/novo-nordisk-a-s-share-repurchase-programme/9941392"
-  },
-  {
-   "t": "BARC",
-   "h": "Irish Takeover Panel DCC ENERGY PLC - Replacement",
-   "pos": [],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/barclays--barc/irish-takeover-panel-dcc-energy-plc-replacement/9941085"
-  },
-  {
-   "t": "PRIS",
-   "h": "Potential transaction & suspension of listing",
-   "pos": [],
-   "neg": [
-    "suspension"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/pristine-capital--pris/potential-transaction-suspension-of-listing/9940828"
-  },
-  {
-   "t": "BARC",
-   "h": "Completion of Buyback Programme",
-   "pos": [
-    "buyback"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/barclays--barc/completion-of-buyback-programme/9940793"
-  },
-  {
-   "t": "RBD",
-   "h": "Additional Subscription for 333,333 Shares",
-   "pos": [],
-   "neg": [
-    "subscription"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/reabold-resources--rbd/additional-subscription-for-333-333-shares/9940283"
-  },
-  {
-   "t": "0FIN",
-   "h": "Orkla ASA: Status share buyback programme",
-   "pos": [
-    "buyback"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/mfn/orkla-asa--0fin/orkla-asa-status-share-buyback-programme/9940049"
-  },
-  {
-   "t": "KMR",
-   "h": "Rule 2.12 Announcement",
-   "pos": [],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/gnw/kenmare-resources-cdi---kmr/rule-2-12-announcement/9940048"
-  },
-  {
-   "t": "BVC",
-   "h": "AGM Statement and Withdrawal of AGM Resolution",
-   "pos": [],
-   "neg": [
-    "withdraw"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/batm-advanced-communications-ltd---bvc/agm-statement-and-withdrawal-of-agm-resolution/9939970"
-  },
-  {
-   "t": "MIND",
-   "h": "Proposed Cancellation of Trading on AIM",
-   "pos": [],
-   "neg": [
-    "cancellation of trading"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/mind-gym--mind/proposed-cancellation-of-trading-on-aim/9939968"
-  },
-  {
-   "t": "XSG",
-   "h": "Direct subscription to raise £0.8m",
-   "pos": [],
-   "neg": [
-    "subscription"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/xeros-technology-group--xsg/direct-subscription-to-raise-0-8m/9939943"
-  },
-  {
-   "t": "ICFG",
-   "h": "Further re Covenant Compliance and Lender Waiver",
-   "pos": [],
-   "neg": [
-    "covenant"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/icfg-limited--icfg/further-re-covenant-compliance-and-lender-waiver/9939934"
   }
  ]
 }
