@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 15:04 UTC",
+ "generated": "2026-12-25 21:39 UTC",
  "note": "Shortlist from the free auto-scan. Prices from Yahoo (delayed, end of day for the last bar). Verify before use.",
  "takeovers": {
   "added": [],
@@ -67,17 +67,7 @@
    "fromHi": -92.6,
    "rv": 5.7,
    "rsi": 18.0,
-   "sig": null,
-   "news": [
-    {
-     "h": "Statement Regarding Device Authority",
-     "pos": [],
-     "neg": [
-      "administration"
-     ],
-     "u": "https://www.investegate.co.uk/announcement/rns/tern--tern/statement-regarding-device-authority/9937572"
-    }
-   ]
+   "sig": null
   },
   {
    "t": "88E",
@@ -122,12 +112,6 @@
      "pos": [],
      "neg": [],
      "u": "https://www.investegate.co.uk/announcement/rns/victoria--vcp/half-year-report/9942329"
-    },
-    {
-     "h": "Board Appointment",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/victoria--vcp/board-appointment/9937586"
     }
    ]
   },
@@ -252,12 +236,6 @@
      "pos": [],
      "neg": [],
      "u": "https://www.investegate.co.uk/announcement/rns/advanced-medical-solutions-group--ams/cancellation-advanced-medical-solutions-group/9939931"
-    },
-    {
-     "h": "Advanced Medical Solutions Group",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/advanced-medical-solutions-group--ams/director-pdmr-shareholding/9939523"
     }
    ]
   },
@@ -485,21 +463,7 @@
    "fromHi": -92.4,
    "rv": 2.2,
    "rsi": 13.0,
-   "sig": "Oversold",
-   "news": [
-    {
-     "h": "Allergy Therapeutics PLC shares trading on JP...",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/ukn/allergy-therapeutics--agy/allergy-therapeutics-plc-shares-trading-on-jp-/9937583"
-    },
-    {
-     "h": "Cancellation - Allergy Therapeutics Plc",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/allergy-therapeutics--agy/cancellation-allergy-therapeutics-plc/9937545"
-    }
-   ]
+   "sig": "Oversold"
   },
   {
    "t": "DFH",
@@ -523,15 +487,7 @@
    "fromHi": -79.6,
    "rv": 0.9,
    "rsi": 25.0,
-   "sig": "Oversold",
-   "news": [
-    {
-     "h": "Publication of independent Adis Drug Q&A",
-     "pos": [],
-     "neg": [],
-     "u": "https://www.investegate.co.uk/announcement/rns/shield-therapeutics--stx/publication-of-independent-adis-drug-q-a-/9937601"
-    }
-   ]
+   "sig": "Oversold"
   },
   {
    "t": "SVNS",
@@ -686,136 +642,5 @@
    "sig": null
   }
  ],
- "rnsKeywordHits": [
-  {
-   "t": "EQIP",
-   "h": "Completion of Initial Subscription by Sai Green",
-   "pos": [],
-   "neg": [
-    "subscription"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/equipmake-holdings-plc--eqip/completion-of-initial-subscription-by-sai-green-/9943674"
-  },
-  {
-   "t": "IMB",
-   "h": "Statement re Possible Offer",
-   "pos": [
-    "possible offer"
-   ],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/statement-re-possible-offer/9943478"
-  },
-  {
-   "t": "BARC",
-   "h": "Irish Takeover Panel DCC ENERGY PLC",
-   "pos": [],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/barclays--barc/irish-takeover-panel-dcc-energy-plc/9943435"
-  },
-  {
-   "t": "BARC",
-   "h": "Irish Takeover Panel IRISH RESDENTAL PROP REIT PLC",
-   "pos": [],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/barclays--barc/irish-takeover-panel-irish-resdental-prop-reit-plc/9943430"
-  },
-  {
-   "t": "SCSP",
-   "h": "Placing. Operational Update. Restoration Update.",
-   "pos": [],
-   "neg": [
-    "placing"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/seed-capital-solutions--scsp/placing-operational-update-restoration-update-/9942589"
-  },
-  {
-   "t": "PHAR",
-   "h": "Rules 8.1, 8.2 and 8.4 of the Takeover Code",
-   "pos": [],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/pharos-energy--phar/rules-8-1-8-2-and-8-4-of-the-takeover-code/9942503"
-  },
-  {
-   "t": "BNZL",
-   "h": "Third tranche of 2026 Share Buyback Programme",
-   "pos": [
-    "buyback"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/bunzl--bnzl/third-tranche-of-2026-share-buyback-programme/9942374"
-  },
-  {
-   "t": "KRPZ",
-   "h": "Half-Yearly Report Update & Suspension of Trading",
-   "pos": [],
-   "neg": [
-    "suspension"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/kropz--krpz/half-yearly-report-update-suspension-of-trading/9942351"
-  },
-  {
-   "t": "PHE",
-   "h": "Result of Retail Offer, Restoration of Trading",
-   "pos": [],
-   "neg": [
-    "retail offer"
-   ],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/powerhouse-energy-group--phe/result-of-retail-offer-restoration-of-trading/9942348"
-  },
-  {
-   "t": "PHAR",
-   "h": "Disclosure under Rule 2.10(c) of the Takeover Code",
-   "pos": [],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/pharos-energy--phar/disclosure-under-rule-2-10-c-of-the-takeover-code/9942345"
-  },
-  {
-   "t": "ATM",
-   "h": "Joint Statement re Possible Offer",
-   "pos": [
-    "possible offer"
-   ],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/andrada-mining-limited-npv--atm/joint-statement-re-possible-offer/9942325"
-  },
-  {
-   "t": "BOOT",
-   "h": "Covenant amendment",
-   "pos": [],
-   "neg": [
-    "covenant"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/henry-boot--boot/covenant-amendment-/9942305"
-  },
-  {
-   "t": "KMR",
-   "h": "Updated Possible Offer",
-   "pos": [
-    "possible offer"
-   ],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/gnw/kenmare-resources-cdi---kmr/updated-possible-offer/9942286"
-  },
-  {
-   "t": "OSEC",
-   "h": "Statement regarding Merger and Close of Offer...",
-   "pos": [],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/gnw/octopus-aim-vct-2--osec/statement-regarding-merger-and-close-of-offer-/9942284"
-  }
- ]
+ "rnsKeywordHits": []
 }
