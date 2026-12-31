@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 15:39 UTC",
+ "generated": "2026-12-31 22:18 UTC",
  "note": "Shortlist from the free auto-scan. Prices from Yahoo (delayed, end of day for the last bar). Verify before use.",
  "takeovers": {
   "added": [],
@@ -38,6 +38,18 @@
      "u": "https://www.investegate.co.uk/announcement/rns/nativo-resources--ntvo/la-patona-gold-plant-1st-tranche-project-finance/9949528"
     }
    ]
+  },
+  {
+   "t": "FCX",
+   "m": "US Large",
+   "n": "Freeport-McMoRan",
+   "pxs": "$56.30",
+   "d1": 12.5,
+   "d5": 9.3,
+   "fromHi": -29.8,
+   "rv": 3.1,
+   "rsi": 60.0,
+   "sig": null
   },
   {
    "t": "ITX",
@@ -120,27 +132,15 @@
  ],
  "testing": [
   {
-   "t": "WEN",
-   "m": "US",
-   "n": "The Wendy's Company",
-   "pxs": "$9.93",
-   "d1": 0.3,
-   "d5": 2.4,
-   "fromHi": -0.1,
-   "rv": 0.1,
-   "rsi": 66.0,
-   "sig": "Testing"
-  },
-  {
    "t": "PTC",
    "m": "US Large",
    "n": "PTC Inc.",
-   "pxs": "$196.98",
-   "d1": -0.1,
-   "d5": 0.3,
+   "pxs": "$197.14",
+   "d1": 0.0,
+   "d5": 0.4,
    "fromHi": -0.1,
-   "rv": 0.0,
-   "rsi": 61.0,
+   "rv": 0.3,
+   "rsi": 63.0,
    "sig": "Testing"
   },
   {
@@ -153,6 +153,18 @@
    "fromHi": -0.1,
    "rv": 0.5,
    "rsi": 63.0,
+   "sig": "Testing"
+  },
+  {
+   "t": "ADT",
+   "m": "US",
+   "n": "ADT Inc.",
+   "pxs": "$9.98",
+   "d1": 0.0,
+   "d5": 0.0,
+   "fromHi": -0.2,
+   "rv": 0.2,
+   "rsi": 73.0,
    "sig": "Testing"
   },
   {
@@ -192,27 +204,15 @@
    "sig": "Testing"
   },
   {
-   "t": "ADT",
-   "m": "US",
-   "n": "ADT Inc.",
-   "pxs": "$9.97",
-   "d1": -0.1,
-   "d5": -0.1,
-   "fromHi": -0.3,
-   "rv": 0.1,
-   "rsi": 71.0,
-   "sig": "Testing"
-  },
-  {
    "t": "SAFT",
    "m": "US",
    "n": "Safety Insurance Group, Inc.",
-   "pxs": "$104.39",
-   "d1": 0.0,
+   "pxs": "$104.34",
+   "d1": -0.0,
    "d5": 0.1,
    "fromHi": -0.3,
-   "rv": 0.0,
-   "rsi": 59.0,
+   "rv": 0.5,
+   "rsi": 57.0,
    "sig": "Testing"
   },
   {
@@ -225,6 +225,18 @@
    "fromHi": -0.3,
    "rv": 0.3,
    "rsi": 70.0,
+   "sig": "Testing"
+  },
+  {
+   "t": "PAYO",
+   "m": "US",
+   "n": "Payoneer Global Inc.",
+   "pxs": "$7.23",
+   "d1": 0.4,
+   "d5": 0.3,
+   "fromHi": -0.4,
+   "rv": 0.5,
+   "rsi": 57.0,
    "sig": "Testing"
   },
   {
@@ -260,15 +272,15 @@
    ]
   },
   {
-   "t": "HICL",
-   "m": "FTSE",
-   "n": "HICL Infrastructure Company",
-   "pxs": "146p",
-   "d1": 0.6,
-   "d5": 2.0,
+   "t": "DGX",
+   "m": "US Large",
+   "n": "Quest Diagnostics",
+   "pxs": "$273.58",
+   "d1": -0.0,
+   "d5": 1.1,
    "fromHi": -0.5,
-   "rv": 0.2,
-   "rsi": 74.0,
+   "rv": 0.5,
+   "rsi": 64.0,
    "sig": "Testing"
   }
  ],
@@ -342,6 +354,18 @@
    "sig": "Oversold"
   },
   {
+   "t": "JBLU",
+   "m": "US",
+   "n": "JetBlue",
+   "pxs": "$2.91",
+   "d1": -13.1,
+   "d5": -15.4,
+   "fromHi": -56.0,
+   "rv": 1.4,
+   "rsi": 35.0,
+   "sig": "Oversold"
+  },
+  {
    "t": "IMM",
    "m": "UK small",
    "n": "Immupharma",
@@ -381,11 +405,11 @@
    "t": "GSHD",
    "m": "US",
    "n": "Goosehead Insurance, Inc.",
-   "pxs": "$36.08",
-   "d1": -0.3,
-   "d5": -11.8,
+   "pxs": "$36.12",
+   "d1": -0.2,
+   "d5": -11.7,
    "fromHi": -53.6,
-   "rv": 0.0,
+   "rv": 0.8,
    "rsi": 31.0,
    "sig": "Oversold"
   },
@@ -399,18 +423,6 @@
    "fromHi": -86.5,
    "rv": 1.6,
    "rsi": 29.0,
-   "sig": "Oversold"
-  },
-  {
-   "t": "DAVE",
-   "m": "US",
-   "n": "Dave, Inc.",
-   "pxs": "$211.50",
-   "d1": -2.5,
-   "d5": -10.5,
-   "fromHi": -53.8,
-   "rv": 0.1,
-   "rsi": 35.0,
    "sig": "Oversold"
   }
  ],
@@ -532,63 +544,51 @@
    "sig": null
   },
   {
-   "t": "AEHR",
+   "t": "AMRC",
    "m": "US",
-   "n": "Aehr Test Systems",
-   "pxs": "$43.78",
-   "d1": -3.9,
-   "d5": -16.8,
-   "fromHi": -70.3,
-   "rv": 0.1,
-   "rsi": 41.0,
+   "n": "Ameresco",
+   "pxs": "$21.83",
+   "d1": -3.7,
+   "d5": -2.7,
+   "fromHi": -41.2,
+   "rv": 0.6,
+   "rsi": 49.0,
    "sig": null
   },
   {
    "t": "FOSL",
    "m": "US",
    "n": "Fossil Group",
-   "pxs": "$7.20",
-   "d1": -4.0,
-   "d5": -5.3,
-   "fromHi": -31.8,
-   "rv": 0.1,
-   "rsi": 38.0,
+   "pxs": "$7.14",
+   "d1": -4.8,
+   "d5": -6.1,
+   "fromHi": -32.3,
+   "rv": 0.8,
+   "rsi": 37.0,
    "sig": null
   },
   {
-   "t": "FWRG",
+   "t": "HELE",
    "m": "US",
-   "n": "First Watch Restaurant Group",
-   "pxs": "$13.46",
-   "d1": -5.3,
-   "d5": -2.6,
-   "fromHi": -24.0,
-   "rv": 0.1,
-   "rsi": 48.0,
+   "n": "Helen of Troy",
+   "pxs": "$33.46",
+   "d1": -3.1,
+   "d5": -2.2,
+   "fromHi": -14.3,
+   "rv": 0.4,
+   "rsi": 45.0,
    "sig": null
   },
   {
-   "t": "SATL",
+   "t": "PONY",
    "m": "US",
-   "n": "Satellogic",
-   "pxs": "$2.49",
-   "d1": -3.9,
-   "d5": -10.4,
-   "fromHi": -79.2,
-   "rv": 0.1,
-   "rsi": 43.0,
-   "sig": null
-  },
-  {
-   "t": "SEZL",
-   "m": "US",
-   "n": "Sezzle",
-   "pxs": "$135.20",
-   "d1": -3.0,
-   "d5": -5.4,
-   "fromHi": -30.9,
-   "rv": 0.1,
-   "rsi": 42.0,
+   "n": "Pony AI",
+   "pxs": "$2.84",
+   "d1": 6.0,
+   "d5": -3.4,
+   "fromHi": -83.9,
+   "rv": 1.2,
+   "rsi": 40.0,
    "sig": null
   }
  ],
@@ -698,67 +698,6 @@
    ],
    "bid": false,
    "u": "https://www.investegate.co.uk/announcement/rns/gana-media-group-plc--gana/delay-in-publication-of-annual-report-and-accounts/9949321"
-  },
-  {
-   "t": "FDBK",
-   "h": "Correction: Result of Retail Offer",
-   "pos": [],
-   "neg": [
-    "retail offer"
-   ],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/feedback--fdbk/correction-result-of-retail-offer-/9948687"
-  },
-  {
-   "t": "EVOK",
-   "h": "Suspension - Evoke Plc",
-   "pos": [],
-   "neg": [
-    "suspension"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/evoke-di---evok/suspension-evoke-plc/9948168"
-  },
-  {
-   "t": "SCSP",
-   "h": "Further to Placing, Creditors, Suspension & TVR",
-   "pos": [],
-   "neg": [
-    "placing",
-    "suspension"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/seed-capital-solutions--scsp/further-to-placing-creditors-suspension-tvr/9947637"
-  },
-  {
-   "t": "AQSE",
-   "h": "Aquis Stock Exchange: Withdrawal from trading",
-   "pos": [],
-   "neg": [
-    "withdraw"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/eqs/aquis-stock-exchange--aqse/aquis-stock-exchange-withdrawal-from-trading/9947445"
-  },
-  {
-   "t": "FDBK",
-   "h": "Result of Retail Offer",
-   "pos": [],
-   "neg": [
-    "retail offer"
-   ],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/feedback--fdbk/result-of-retail-offer-/9947442"
-  },
-  {
-   "t": "HODL",
-   "h": "Share Buyback",
-   "pos": [
-    "buyback"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/b-hodl-plc--hodl/share-buyback-/9947393"
   }
  ]
 }
