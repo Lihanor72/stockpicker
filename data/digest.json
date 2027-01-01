@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 15:59 UTC",
+ "generated": "2027-01-01 22:28 UTC",
  "note": "Shortlist from the free auto-scan. Prices from Yahoo (delayed, end of day for the last bar). Verify before use.",
  "takeovers": {
   "added": [],
@@ -564,102 +564,5 @@
    "sig": null
   }
  ],
- "rnsKeywordHits": [
-  {
-   "t": "DCC",
-   "h": "Irish Takeover Panel DCC ENERGY PLC",
-   "pos": [],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/irish-takeover-panel-dcc-energy-plc/9951380"
-  },
-  {
-   "t": "GCM",
-   "h": "Delay in publication of annual accounts",
-   "pos": [],
-   "neg": [
-    "delay"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/gcm-resources--gcm/delay-in-publication-of-annual-accounts/9951320"
-  },
-  {
-   "t": "RCP",
-   "h": "Share Buyback Management",
-   "pos": [
-    "buyback"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/rit-capital-partners--rcp/share-buyback-management/9950811"
-  },
-  {
-   "t": "GDP",
-   "h": "Annual Report Update and Suspension of Trading",
-   "pos": [],
-   "neg": [
-    "suspension"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/goldplat--gdp/annual-report-update-and-suspension-of-trading-/9950776"
-  },
-  {
-   "t": "0OGK",
-   "h": "Subsea7 awarded contract extension offshore T...",
-   "pos": [
-    "awarded"
-   ],
-   "neg": [],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/gnw/subsea-7-sa--0ogk/subsea7-awarded-contract-extension-offshore-t-/9950643"
-  },
-  {
-   "t": "AQSE",
-   "h": "Aquis Stock Exchange: withdrawal from trading",
-   "pos": [],
-   "neg": [
-    "withdraw"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/eqs/aquis-stock-exchange--aqse/aquis-stock-exchange-withdrawal-from-trading/9949580"
-  },
-  {
-   "t": "IRON",
-   "h": "£155,000 Loan Secured and Delay to FY26 Accounts",
-   "pos": [],
-   "neg": [
-    "delay"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/ironveld--iron/-155-000-loan-secured-and-delay-to-fy26-accounts-/9949542"
-  },
-  {
-   "t": "CPAI",
-   "h": "Business and Strategy Update; Fundraise",
-   "pos": [],
-   "neg": [
-    "fundrais"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/capai-plc--cpai/business-and-strategy-update-fundraise/9949541"
-  },
-  {
-   "t": "ORCA",
-   "h": "Delay in Publication of FY26 Accounts",
-   "pos": [],
-   "neg": [
-    "delay"
-   ],
-   "bid": false,
-   "u": "https://www.investegate.co.uk/announcement/rns/orcadian-energy--orca/delay-in-publication-of-fy26-accounts/9949539"
-  },
-  {
-   "t": "KMR",
-   "h": "Rule 2.12 Announcement",
-   "pos": [],
-   "neg": [],
-   "bid": true,
-   "u": "https://www.investegate.co.uk/announcement/gnw/kenmare-resources-cdi---kmr/rule-2-12-announcement/9949515"
-  }
- ]
+ "rnsKeywordHits": []
 }
